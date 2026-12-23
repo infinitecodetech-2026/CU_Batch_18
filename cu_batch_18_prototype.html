@@ -1,0 +1,3700 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ব্যাচ-১৮ ডিরেক্টরি ও কেন্দ্রীয় আর্কাইভ | চট্টগ্রাম বিশ্ববিদ্যালয় — এসো মিলি প্রাণের উচ্ছ্বাসে</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700;800&family=Tiro+Bangla:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       1. MAGAZINE COLOR SYSTEM & PAPER TEXTURE TOKENS
+       ========================================================================== */
+    :root {
+      --emerald-950: #092B1E;
+      --emerald-900: #0E3F2C;
+      --emerald-800: #165B40;
+      --emerald-700: #1E7553;
+      --emerald-100: #E2EFEA;
+
+      --ochre-600: #B97E12;
+      --ochre-500: #D99B26;
+      --ochre-400: #E9B949;
+      --ochre-100: #FBF2DC;
+
+      --crimson-800: #7B211A;
+      --crimson-700: #A83228;
+      --crimson-100: #F8E5E3;
+
+      --teal-700: #0F7A6B;
+      --teal-500: #169B88;
+      --teal-100: #E0F2EF;
+
+      --ink-900: #16222E;
+      --ink-700: #33424E;
+      --ink-500: #5B6760;
+
+      --paper-base: #F4EFE2;
+      --paper-alt: #EAE2CE;
+      --paper-card: #FCF9F2;
+      --paper-border: #D9CEB5;
+
+      --shadow-xs: 0 2px 6px rgba(15, 32, 25, 0.06);
+      --shadow-sm: 0 6px 18px rgba(15, 32, 25, 0.09);
+      --shadow-md: 0 14px 36px rgba(15, 32, 25, 0.14);
+      --shadow-lg: 0 22px 52px rgba(9, 43, 30, 0.22);
+
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+
+      /* Subtle woven linen + archival paper grain texture */
+      --texture-paper:
+        radial-gradient(circle at 12% 18%, rgba(217, 155, 38, 0.09), transparent 36%),
+        radial-gradient(circle at 88% 80%, rgba(15, 122, 107, 0.08), transparent 38%),
+        repeating-linear-gradient(0deg, rgba(22, 91, 64, 0.025) 0px, rgba(22, 91, 64, 0.025) 1px, transparent 1px, transparent 5px),
+        repeating-linear-gradient(90deg, rgba(168, 50, 40, 0.018) 0px, rgba(168, 50, 40, 0.018) 1px, transparent 1px, transparent 5px);
+
+      --texture-linen-alt:
+        radial-gradient(circle at 85% 15%, rgba(168, 50, 40, 0.07), transparent 40%),
+        radial-gradient(circle at 15% 85%, rgba(217, 155, 38, 0.10), transparent 42%),
+        repeating-linear-gradient(45deg, rgba(22, 34, 46, 0.024) 0px, rgba(22, 34, 46, 0.024) 1px, transparent 1px, transparent 8px),
+        repeating-linear-gradient(-45deg, rgba(22, 91, 64, 0.022) 0px, rgba(22, 91, 64, 0.022) 1px, transparent 1px, transparent 8px);
+
+      --texture-dark-emerald:
+        radial-gradient(circle at 18% 22%, rgba(217, 155, 38, 0.16), transparent 42%),
+        radial-gradient(circle at 82% 76%, rgba(22, 155, 136, 0.16), transparent 44%),
+        repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.028) 0px, rgba(255, 255, 255, 0.028) 1px, transparent 1px, transparent 10px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Hind Siliguri', 'Noto Serif Bengali', sans-serif;
+      background-color: var(--paper-base);
+      color: var(--ink-900);
+      line-height: 1.65;
+      font-size: 16px;
+      overflow-x: hidden;
+      position: relative;
+      z-index: 0;
+    }
+
+    /* Continuous archival paper texture strictly behind all content and images */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background-color: var(--paper-base);
+      background-image: var(--texture-paper);
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 22px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Magazine Diamond Mosaic Accent Strip (from pages 12, 13 & VC page) */
+    .mosaic-strip {
+      height: 10px;
+      width: 100%;
+      position: relative;
+      z-index: 1;
+      background-image:
+        linear-gradient(135deg, var(--crimson-700) 25%, transparent 25%),
+        linear-gradient(225deg, var(--ochre-500) 25%, transparent 25%),
+        linear-gradient(45deg, var(--teal-700) 25%, transparent 25%),
+        linear-gradient(315deg, var(--emerald-800) 25%, var(--paper-alt) 25%);
+      background-position: 10px 0, 10px 0, 0 0, 0 0;
+      background-size: 20px 20px;
+      background-repeat: repeat-x;
+      opacity: 0.88;
+    }
+
+    .mosaic-corner {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 84px;
+      height: 36px;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.68;
+      background-image:
+        linear-gradient(135deg, var(--crimson-700) 25%, transparent 25%),
+        linear-gradient(225deg, var(--ochre-500) 25%, transparent 25%),
+        linear-gradient(45deg, var(--emerald-800) 25%, transparent 25%),
+        linear-gradient(315deg, var(--teal-700) 25%, transparent 25%);
+      background-position: 9px 0, 9px 0, 0 0, 0 0;
+      background-size: 18px 18px;
+      border-bottom-right-radius: 12px;
+    }
+
+    /* ==========================================================================
+       2. STICKY EDITORIAL HEADER
+       ========================================================================== */
+    header.site-header {
+      background-color: rgba(252, 249, 242, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 2px solid var(--paper-border);
+      position: sticky;
+      top: 0;
+      z-index: 120;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .nav-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 10px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink-900);
+    }
+
+    .brand-emblems {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--paper-base);
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1.5px solid var(--paper-border);
+      box-shadow: var(--shadow-xs);
+    }
+
+    .cu-crest-img {
+      width: 34px;
+      height: 34px;
+      object-fit: contain;
+      filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.1));
+    }
+
+    .brand-divider-pipe {
+      width: 1.5px;
+      height: 24px;
+      background: var(--paper-border);
+    }
+
+    .batch18-pinwheel {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-family: 'Noto Serif Bengali', 'Tiro Bangla', serif;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--emerald-900);
+      line-height: 1.2;
+    }
+
+    .brand-text span {
+      font-size: 0.8rem;
+      color: var(--crimson-700);
+      font-weight: 600;
+      display: block;
+    }
+
+    nav.main-nav {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    nav.main-nav a {
+      text-decoration: none;
+      color: var(--ink-700);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+    }
+
+    nav.main-nav a:hover,
+    nav.main-nav a.active {
+      background-color: var(--emerald-100);
+      color: var(--emerald-900);
+    }
+
+    .upload-cta-nav {
+      background: linear-gradient(135deg, var(--crimson-700), var(--crimson-800));
+      color: #FFFFFF !important;
+      padding: 8px 15px !important;
+      border-radius: 999px !important;
+      box-shadow: 0 4px 12px rgba(168, 50, 40, 0.25);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .upload-cta-nav:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(168, 50, 40, 0.35);
+      background: linear-gradient(135deg, #b8372c, var(--crimson-800)) !important;
+    }
+
+    /* ==========================================================================
+       3. UNIQUE EDITORIAL HERO WITH MAGAZINE COVER STACK
+       ========================================================================== */
+    .hero {
+      position: relative;
+      background-color: var(--emerald-950);
+      background-image: var(--texture-dark-emerald);
+      color: #FFFFFF;
+      padding: 54px 0 64px;
+      overflow: hidden;
+      border-bottom: 5px solid var(--ochre-500);
+    }
+
+    .hero-campus-backdrop {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background-image: url('./CU 18 Batch/vasity_drone_view.png');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.14;
+      filter: saturate(0.85) contrast(1.08);
+      pointer-events: none;
+    }
+
+    /* Sweeping geometric arcs inspired by Cover 5.jpeg */
+    .hero-arc-gold {
+      position: absolute;
+      top: -120px;
+      right: -120px;
+      width: 560px;
+      height: 560px;
+      z-index: 0;
+      border-radius: 50%;
+      border: 42px solid rgba(217, 155, 38, 0.14);
+      pointer-events: none;
+    }
+
+    .hero-arc-teal {
+      position: absolute;
+      bottom: -160px;
+      left: -100px;
+      width: 440px;
+      height: 440px;
+      z-index: 0;
+      border-radius: 50%;
+      border: 34px solid rgba(22, 155, 136, 0.14);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.18fr 0.92fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-kicker-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(217, 155, 38, 0.18);
+      border: 1px solid rgba(233, 185, 73, 0.45);
+      color: var(--ochre-400);
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 5px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.2px;
+    }
+
+    .storage-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 122, 107, 0.28);
+      border: 1px solid rgba(22, 155, 136, 0.5);
+      color: #BCEBE3;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .storage-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #3BE2A6;
+      box-shadow: 0 0 8px #3BE2A6;
+    }
+
+    .hero-title-bn {
+      font-family: 'Tiro Bangla', 'Noto Serif Bengali', serif;
+      font-size: 3.1rem;
+      line-height: 1.18;
+      color: var(--ochre-400);
+      margin-bottom: 12px;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      color: #F4EFE2;
+      margin-bottom: 14px;
+      font-weight: 500;
+      border-left: 3px solid var(--crimson-700);
+      padding-left: 14px;
+    }
+
+    .hero-desc {
+      color: #C7DDD3;
+      font-size: 0.98rem;
+      margin-bottom: 24px;
+      max-width: 600px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-top: 3px solid var(--ochre-500);
+      padding: 12px 12px;
+      border-radius: var(--radius-sm);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.38rem;
+      color: var(--ochre-400);
+      line-height: 1.2;
+      font-family: 'Noto Serif Bengali', serif;
+    }
+
+    .stat-box span {
+      font-size: 0.78rem;
+      color: #D5E6DE;
+      display: block;
+      margin-top: 2px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.94rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: all 0.2s ease;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--ochre-400), var(--ochre-500));
+      color: var(--ink-900);
+      box-shadow: 0 6px 16px rgba(217, 155, 38, 0.28);
+    }
+
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(217, 155, 38, 0.4);
+    }
+
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      border-color: rgba(233, 185, 73, 0.55);
+    }
+
+    .btn-outline-light:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .btn-emerald {
+      background: linear-gradient(135deg, var(--emerald-800), var(--emerald-900));
+      color: #FFFFFF;
+    }
+
+    .btn-emerald:hover {
+      background: linear-gradient(135deg, var(--emerald-700), var(--emerald-800));
+      transform: translateY(-1px);
+    }
+
+    .btn-crimson {
+      background: linear-gradient(135deg, var(--crimson-700), var(--crimson-800));
+      color: #FFFFFF;
+    }
+
+    .btn-crimson:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 14px rgba(168, 50, 40, 0.28);
+    }
+
+    .btn-paper {
+      background: var(--paper-card);
+      color: var(--emerald-900);
+      border-color: var(--paper-border);
+    }
+
+    .btn-paper:hover {
+      border-color: var(--emerald-800);
+      background: var(--emerald-100);
+    }
+
+    /* Interactive Magazine Showcase Deck */
+    .hero-showcase {
+      background: rgba(252, 249, 242, 0.96);
+      color: var(--ink-900);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      border: 2px solid var(--ochre-400);
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .showcase-stage {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: var(--emerald-950);
+      height: 310px;
+      border: 1.5px solid var(--paper-border);
+      cursor: pointer;
+    }
+
+    .showcase-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .showcase-stage:hover img {
+      transform: scale(1.03);
+    }
+
+    .showcase-overlay-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      background: linear-gradient(to top, rgba(9, 43, 30, 0.92), rgba(9, 43, 30, 0.4) 70%, transparent);
+      color: #FFFFFF;
+      padding: 28px 16px 14px;
+    }
+
+    .showcase-overlay-caption span {
+      display: inline-block;
+      background: var(--ochre-500);
+      color: var(--ink-900);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+
+    .showcase-overlay-caption h4 {
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+
+    .showcase-thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .showcase-thumb {
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 2px solid transparent;
+      height: 62px;
+      cursor: pointer;
+      position: relative;
+      opacity: 0.74;
+      transition: all 0.2s ease;
+    }
+
+    .showcase-thumb.active,
+    .showcase-thumb:hover {
+      opacity: 1;
+      border-color: var(--crimson-700);
+      transform: translateY(-2px);
+    }
+
+    .showcase-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* ==========================================================================
+       4. SECTIONS & TEXTURED SURFACES (ALWAYS BEHIND CONTENT & IMAGES)
+       ========================================================================== */
+    section.section-block {
+      padding: 62px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    section.section-block::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: var(--texture-paper);
+    }
+
+    section.section-block.linen-alt {
+      background-color: var(--paper-alt);
+      border-top: 1px solid var(--paper-border);
+      border-bottom: 1px solid var(--paper-border);
+    }
+
+    section.section-block.linen-alt::before {
+      background-image: var(--texture-linen-alt);
+    }
+
+    /* Ensure all cards, images, inputs, and content sit strictly above textures */
+    .resource-card > *:not(.mosaic-corner),
+    .member-card > *:not(.mosaic-corner),
+    .committee-card > *,
+    .history-card > *,
+    .message-card > *,
+    .hub-toolbar > *,
+    .filter-bar > *,
+    .hero-showcase > *,
+    .memoriam-dedication-card > *,
+    .memoriam-list-box > *,
+    img,
+    iframe,
+    video,
+    input,
+    select,
+    textarea {
+      position: relative;
+      z-index: 2;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid rgba(22, 91, 64, 0.25);
+      position: relative;
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--crimson-700);
+      background: var(--crimson-100);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .section-title-group h2 {
+      font-family: 'Tiro Bangla', 'Noto Serif Bengali', serif;
+      font-size: 2rem;
+      color: var(--emerald-900);
+      line-height: 1.24;
+    }
+
+    .section-title-group p {
+      color: var(--ink-500);
+      font-size: 0.96rem;
+      margin-top: 2px;
+    }
+
+    /* ==========================================================================
+       5. CENTRALIZED RESOURCE HUB (IMAGES, TEXTS, YOUTUBE/VIDEOS, MAGAZINE SCANS)
+       ========================================================================== */
+    .hub-toolbar {
+      background: rgba(252, 249, 242, 0.88);
+      backdrop-filter: blur(4px);
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      position: relative;
+      z-index: 2;
+      overflow: hidden;
+    }
+
+    .hub-filter-pills {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .pill-tab {
+      background: var(--paper-base);
+      border: 1.5px solid var(--paper-border);
+      color: var(--ink-700);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pill-tab:hover {
+      border-color: var(--emerald-800);
+      color: var(--emerald-900);
+    }
+
+    .pill-tab.active {
+      background: var(--emerald-900);
+      color: #FFFFFF;
+      border-color: var(--emerald-900);
+      box-shadow: 0 4px 10px rgba(14, 63, 44, 0.22);
+    }
+
+    .hub-quick-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .quick-upload-chip {
+      border: 1.5px dashed var(--crimson-700);
+      background: var(--crimson-100);
+      color: var(--crimson-800);
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .quick-upload-chip:hover {
+      background: var(--crimson-700);
+      color: #FFFFFF;
+      border-style: solid;
+    }
+
+    .resource-bento-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 22px;
+    }
+
+    .resource-card {
+      background: rgba(252, 249, 242, 0.90);
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .resource-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .resource-media-box {
+      position: relative;
+      height: 210px;
+      background: var(--emerald-950);
+      overflow: hidden;
+    }
+
+    .resource-media-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: pointer;
+      transition: transform 0.35s ease;
+    }
+
+    .resource-card:hover .resource-media-box img {
+      transform: scale(1.04);
+    }
+
+    .resource-media-box iframe,
+    .resource-media-box video {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+      background: #000;
+    }
+
+    .resource-type-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 4;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .badge-image { background: var(--emerald-800); }
+    .badge-video { background: #CC1D1D; }
+    .badge-text  { background: var(--ochre-600); }
+    .badge-scan  { background: var(--teal-700); }
+
+    .resource-text-banner {
+      padding: 20px 18px 10px;
+      background: linear-gradient(135deg, var(--ochre-100), var(--paper-card));
+      border-bottom: 1px dashed var(--paper-border);
+      position: relative;
+    }
+
+    .resource-body {
+      padding: 16px 18px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .resource-body h4 {
+      font-size: 1.08rem;
+      color: var(--emerald-900);
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .resource-body p {
+      font-size: 0.89rem;
+      color: var(--ink-700);
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .resource-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px solid var(--paper-border);
+      font-size: 0.8rem;
+      color: var(--ink-500);
+      gap: 8px;
+    }
+
+    .resource-link-btn {
+      background: var(--emerald-100);
+      color: var(--emerald-900);
+      border: 1px solid rgba(22, 91, 64, 0.25);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .resource-link-btn:hover {
+      background: var(--emerald-800);
+      color: #FFFFFF;
+    }
+
+    /* YouTube clickable card cover before playing */
+    .yt-poster {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      cursor: pointer;
+      background: #111;
+    }
+
+    .yt-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.86;
+    }
+
+    .yt-play-circle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 62px;
+      height: 44px;
+      background: rgba(220, 24, 24, 0.92);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FFFFFF;
+      font-size: 1.25rem;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.45);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .yt-poster:hover .yt-play-circle {
+      transform: translate(-50%, -50%) scale(1.08);
+      background: #E60000;
+    }
+
+    /* ==========================================================================
+       6. MEMBER DIRECTORY (MAGAZINE PAGE STYLE + VIEW TOGGLE)
+       ========================================================================== */
+    .filter-bar {
+      background: var(--paper-card);
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 24px;
+      display: grid;
+      grid-template-columns: 1.7fr 1fr 1fr auto;
+      gap: 12px;
+      box-shadow: var(--shadow-xs);
+      align-items: center;
+    }
+
+    .filter-bar input,
+    .filter-bar select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.94rem;
+      background: var(--paper-base);
+      color: var(--ink-900);
+    }
+
+    .filter-bar input:focus,
+    .filter-bar select:focus {
+      outline: none;
+      border-color: var(--emerald-800);
+      background: #FFFFFF;
+    }
+
+    .view-toggle {
+      display: flex;
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background: var(--paper-base);
+    }
+
+    .view-toggle button {
+      border: none;
+      background: transparent;
+      padding: 9px 12px;
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      color: var(--ink-700);
+    }
+
+    .view-toggle button.active {
+      background: var(--emerald-800);
+      color: #FFFFFF;
+    }
+
+    .member-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(305px, 1fr));
+      gap: 20px;
+    }
+
+    .member-card {
+      background: rgba(252, 249, 242, 0.90);
+      background-image: radial-gradient(circle at 100% 0%, rgba(217, 155, 38, 0.08), transparent 45%);
+      border: 1.5px solid var(--paper-border);
+      border-top: 4px solid var(--emerald-800);
+      border-radius: var(--radius-md);
+      padding: 20px 18px 16px;
+      box-shadow: var(--shadow-xs);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+      overflow: hidden;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .member-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .member-top {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .member-avatar {
+      width: 68px;
+      height: 68px;
+      border-radius: var(--radius-sm);
+      border: 2px solid var(--ochre-500);
+      background-color: var(--emerald-100);
+      flex-shrink: 0;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-xs);
+    }
+
+    .member-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .member-head h3 {
+      font-size: 1.08rem;
+      color: var(--emerald-900);
+      line-height: 1.3;
+    }
+
+    .member-dept-badge {
+      display: inline-block;
+      background: var(--emerald-100);
+      color: var(--emerald-900);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-top: 4px;
+    }
+
+    .member-role-badge {
+      display: inline-block;
+      background: var(--crimson-100);
+      color: var(--crimson-700);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-top: 4px;
+      margin-left: 4px;
+    }
+
+    .member-meta-list {
+      list-style: none;
+      font-size: 0.87rem;
+      color: var(--ink-900);
+      border-top: 1px dashed var(--paper-border);
+      padding-top: 10px;
+      margin-bottom: 12px;
+      display: grid;
+      gap: 5px;
+    }
+
+    .member-meta-list li strong {
+      color: var(--ink-500);
+      font-weight: 600;
+    }
+
+    .blood-pill {
+      display: inline-block;
+      background: var(--teal-700);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.75rem;
+      padding: 1px 8px;
+      border-radius: 4px;
+    }
+
+    .member-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 10px;
+      border-top: 1px solid var(--paper-border);
+    }
+
+    .member-table-wrap {
+      background: var(--paper-card);
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      overflow-x: auto;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .member-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    .member-table th {
+      background: var(--emerald-900);
+      color: var(--ochre-400);
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .member-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--paper-border);
+      vertical-align: top;
+    }
+
+    .member-table tr:hover td {
+      background: var(--ochre-100);
+    }
+
+    /* ==========================================================================
+       7. EXECUTIVE COMMITTEE & LEADERSHIP TIMELINE (8.jpeg & 3.jpeg)
+       ========================================================================== */
+    .committee-tier-title {
+      font-family: 'Noto Serif Bengali', serif;
+      font-size: 1.15rem;
+      color: var(--crimson-800);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .committee-tier-title::after {
+      content: '';
+      flex: 1;
+      height: 1.5px;
+      background: var(--paper-border);
+    }
+
+    .committee-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .committee-card {
+      background: var(--paper-card);
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      padding: 18px 14px;
+      text-align: center;
+      border-bottom: 4px solid var(--ochre-500);
+      box-shadow: var(--shadow-xs);
+      transition: transform 0.2s ease;
+    }
+
+    .committee-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .committee-card.executive-top {
+      border-bottom-color: var(--crimson-700);
+      background: linear-gradient(180deg, var(--ochre-100), var(--paper-card));
+    }
+
+    .committee-card h4 {
+      font-size: 1.02rem;
+      color: var(--emerald-900);
+      margin-top: 10px;
+    }
+
+    .committee-card .role {
+      display: inline-block;
+      background: var(--emerald-800);
+      color: #FFFFFF;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-top: 6px;
+    }
+
+    .history-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+    }
+
+    .history-card {
+      background: var(--paper-card);
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .history-card-header {
+      background: var(--crimson-800);
+      color: var(--ochre-100);
+      padding: 10px 14px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-align: center;
+      letter-spacing: 0.5px;
+      border-bottom: 3px solid var(--ochre-500);
+    }
+
+    .history-card-body {
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      display: grid;
+      gap: 9px;
+      background: linear-gradient(180deg, rgba(251, 242, 220, 0.45), transparent);
+    }
+
+    .history-role-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px dotted var(--paper-border);
+      padding-bottom: 6px;
+    }
+
+    .history-role-row span:first-child {
+      color: var(--ink-500);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .history-role-row span:last-child {
+      font-weight: 700;
+      color: var(--ink-900);
+      text-align: right;
+    }
+
+    /* ==========================================================================
+       8. MESSAGES & ARTICLES SECTION
+       ========================================================================== */
+    .messages-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 24px;
+    }
+
+    .message-card {
+      background: var(--paper-card);
+      background-image: radial-gradient(circle at 95% 5%, rgba(22, 91, 64, 0.06), transparent 40%);
+      border: 1.5px solid var(--paper-border);
+      border-top: 5px solid var(--crimson-700);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .message-author-bar {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--paper-border);
+    }
+
+    .message-author-bar h3 {
+      font-family: 'Tiro Bangla', serif;
+      font-size: 1.38rem;
+      color: var(--crimson-700);
+      line-height: 1.25;
+    }
+
+    .message-author-bar p {
+      font-size: 0.86rem;
+      color: var(--emerald-900);
+      font-weight: 600;
+    }
+
+    .message-body {
+      font-size: 0.95rem;
+      color: var(--ink-900);
+      text-align: justify;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .message-footer-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
+      border-top: 1px dashed var(--paper-border);
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .message-signature {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--emerald-800);
+    }
+
+    /* ==========================================================================
+       9. IN MEMORIAM / DEDICATION SECTION (Inspired by 11.jpeg, 12.jpeg, 13.jpeg)
+       ========================================================================== */
+    .memoriam-section {
+      background-color: #131B18;
+      background-image:
+        radial-gradient(circle at 20% 25%, rgba(233, 185, 73, 0.14), transparent 36%),
+        radial-gradient(circle at 80% 75%, rgba(22, 91, 64, 0.18), transparent 44%),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.02) 0px, rgba(255, 255, 255, 0.02) 1px, transparent 1px, transparent 6px);
+      color: #EFEAE0;
+      padding: 62px 0;
+      border-top: 4px solid var(--ochre-500);
+      border-bottom: 4px solid var(--ochre-500);
+    }
+
+    .memoriam-layout {
+      display: grid;
+      grid-template-columns: 0.95fr 1.35fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .memoriam-dedication-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(233, 185, 73, 0.35);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      text-align: center;
+    }
+
+    .memoriam-dedication-card img {
+      width: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      border: 2px solid rgba(233, 185, 73, 0.4);
+      margin-bottom: 16px;
+    }
+
+    .memoriam-dedication-card h3 {
+      font-family: 'Tiro Bangla', serif;
+      font-size: 1.65rem;
+      color: var(--ochre-400);
+      margin-bottom: 8px;
+    }
+
+    .memoriam-dedication-card p {
+      font-size: 0.94rem;
+      color: #D7D1C5;
+    }
+
+    .memoriam-list-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .memoriam-search {
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(233, 185, 73, 0.35);
+      background: rgba(0, 0, 0, 0.3);
+      color: #FFFFFF;
+      font-family: inherit;
+      margin-bottom: 14px;
+    }
+
+    .memoriam-roster {
+      max-height: 330px;
+      overflow-y: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 8px;
+      padding-right: 6px;
+    }
+
+    .memoriam-item {
+      background: rgba(255, 255, 255, 0.05);
+      border-left: 3px solid var(--ochre-500);
+      padding: 7px 10px;
+      border-radius: 4px;
+      font-size: 0.85rem;
+      color: #EAE4D7;
+    }
+
+    /* ==========================================================================
+       10. MODALS (UPLOAD STUDIO, LIGHTBOX, READER, MEMBER DETAILS)
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 24, 21, 0.78);
+      backdrop-filter: blur(5px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 18px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--paper-card);
+      border: 2.5px solid var(--emerald-800);
+      border-radius: var(--radius-md);
+      max-width: 780px;
+      width: 100%;
+      max-height: 92vh;
+      overflow-y: auto;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .modal-header {
+      background: var(--emerald-900);
+      color: #FFFFFF;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 3px solid var(--ochre-500);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .modal-header h3 {
+      font-size: 1.12rem;
+    }
+
+    .modal-close {
+      background: var(--crimson-700);
+      color: #FFFFFF;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 22px;
+    }
+
+    .upload-tabs {
+      display: flex;
+      gap: 8px;
+      border-bottom: 2px solid var(--paper-border);
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .upload-tab-btn {
+      background: var(--paper-base);
+      border: 1.5px solid var(--paper-border);
+      border-bottom: none;
+      padding: 9px 14px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: var(--ink-700);
+      cursor: pointer;
+      border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    }
+
+    .upload-tab-btn.active {
+      background: var(--emerald-800);
+      color: #FFFFFF;
+      border-color: var(--emerald-800);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.88rem;
+      margin-bottom: 5px;
+      color: var(--ink-900);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1.5px solid var(--paper-border);
+      border-radius: var(--radius-sm);
+      font-family: inherit;
+      font-size: 0.94rem;
+      background: #FFFFFF;
+      color: var(--ink-900);
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .yt-preview-box {
+      background: var(--paper-base);
+      border: 1.5px dashed var(--emerald-800);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      margin-bottom: 14px;
+    }
+
+    .admin-list-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--paper-base);
+      border: 1px solid var(--paper-border);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 8px;
+      gap: 10px;
+    }
+
+    .delete-btn {
+      background: var(--crimson-700);
+      color: #FFFFFF;
+      border: none;
+      padding: 5px 11px;
+      border-radius: 5px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Toast Notification */
+    .toast-banner {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 2000;
+      background: var(--emerald-900);
+      color: #FFFFFF;
+      border-left: 4px solid var(--ochre-400);
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      box-shadow: var(--shadow-lg);
+      font-weight: 600;
+      font-size: 0.92rem;
+      display: none;
+      max-width: 380px;
+    }
+
+    .toast-banner.show {
+      display: block;
+      animation: slideUp 0.25s ease;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Footer */
+    footer.site-footer {
+      background: var(--ink-900);
+      background-image: var(--texture-dark-emerald);
+      color: #D4DCE4;
+      border-top: 5px solid var(--ochre-500);
+      padding: 42px 0 26px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 28px;
+      margin-bottom: 24px;
+    }
+
+    .footer-grid h4 {
+      color: var(--ochre-400);
+      margin-bottom: 10px;
+      font-size: 1.05rem;
+    }
+
+    .footer-grid p,
+    .footer-grid li {
+      font-size: 0.9rem;
+      color: #C9D5DC;
+    }
+
+    .footer-grid ul {
+      list-style: none;
+      display: grid;
+      gap: 7px;
+    }
+
+    .footer-grid a {
+      color: #D4DCE4;
+      text-decoration: none;
+    }
+
+    .footer-grid a:hover {
+      color: var(--ochre-400);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+      padding-top: 16px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #A4B3BF;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid,
+      .filter-bar,
+      .memoriam-layout,
+      .footer-grid,
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+      .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-title-bn {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- STICKY EDITORIAL HEADER -->
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <div class="brand-emblems">
+          <img src="./CU 18 Batch/logo2.webp" alt="চট্টগ্রাম বিশ্ববিদ্যালয় প্রতীক" class="cu-crest-img" />
+          <span class="brand-divider-pipe"></span>
+          <!-- Batch-18 Pinwheel SVG Emblem extracted from Magazine Cover & Editorial Pages -->
+          <svg class="batch18-pinwheel" viewBox="0 0 100 100" aria-label="ব্যাচ-১৮ লোগো">
+            <circle cx="50" cy="50" r="46" fill="#FAF7EE" stroke="#DDD0B4" stroke-width="2"/>
+            <!-- 5 colorful stylized people figures -->
+            <path d="M50 12 C58 22 64 30 56 38 C49 32 45 24 50 12 Z" fill="#D99B26"/>
+            <circle cx="53" cy="21" r="4.5" fill="#D99B26"/>
+            <path d="M84 36 C77 47 72 54 62 49 C64 40 72 34 84 36 Z" fill="#165B40"/>
+            <circle cx="75" cy="40" r="4.5" fill="#165B40"/>
+            <path d="M74 79 C63 77 54 74 56 63 C65 62 72 68 74 79 Z" fill="#0F7A6B"/>
+            <circle cx="67" cy="72" r="4.5" fill="#0F7A6B"/>
+            <path d="M24 77 C29 66 34 58 44 63 C42 72 34 78 24 77 Z" fill="#A83228"/>
+            <circle cx="31" cy="71" r="4.5" fill="#A83228"/>
+            <path d="M16 37 C27 35 36 38 35 49 C26 51 19 46 16 37 Z" fill="#D97726"/>
+            <circle cx="24" cy="41" r="4.5" fill="#D97726"/>
+            <text x="50" y="57" font-size="22" font-family="Noto Serif Bengali, serif" font-weight="800" fill="#0E3F2C" text-anchor="middle">১৮</text>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>ব্যাচ-১৮ • চট্টগ্রাম বিশ্ববিদ্যালয়</h1>
+          <span>এসো মিলি প্রাণের উচ্ছ্বাসে • কেন্দ্রীয় ডিরেক্টরি ও আর্কাইভ</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#home" class="active">প্রচ্ছদ</a>
+        <a href="#resource-hub">রিসোর্স হাব</a>
+        <a href="#directory">সদস্য ডিরেক্টরি</a>
+        <a href="#committee">কার্যনির্বাহী ও ইতিহাস</a>
+        <a href="#messages">বাণী ও লেখা</a>
+        <a href="#memoriam">উৎসর্গ ও স্মরণ</a>
+        <a href="#upload" class="upload-cta-nav" onclick="openUploadStudio(event, 'media')">+ ছবি / লেখা / ভিডিও আপলোড</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ASYMMETRIC EDITORIAL HERO -->
+  <section id="home" class="hero">
+    <div class="hero-campus-backdrop"></div>
+    <div class="hero-arc-gold"></div>
+    <div class="hero-arc-teal"></div>
+
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <div class="hero-kicker-row">
+            <span class="hero-badge">চট্টগ্রাম বিশ্ববিদ্যালয় • ব্যাচ-১৮ • ডিরেক্টরি ২০২৪</span>
+            <span class="storage-pill" id="storageStatusBadge">
+              <span class="storage-dot"></span>
+              <span id="storageStatusText">লোকালহোস্টে সংরক্ষিত</span>
+            </span>
+          </div>
+
+          <h2 class="hero-title-bn">এসো মিলি প্রাণের উচ্ছ্বাসে</h2>
+          <p class="hero-subtitle">টেকনাফ থেকে তেঁতুলিয়া — পাহাড়, অরণ্য, শাটল ট্রেন ও ঝরনায় বেড়ে ওঠা এক অবিচ্ছেদ্য বন্ধুত্বের নাম।</p>
+          <p class="hero-desc">
+            ম্যাগাজিনের সকল স্মৃতি, সদস্য ডিরেক্টরি, কার্যনির্বাহী পরিষদের ইতিহাস, প্রয়াত বন্ধুদের শ্রদ্ধাঞ্জলি এবং নতুন ছবি, লেখা ও ভিডিও — সব এক কেন্দ্রীয় প্ল্যাটফর্মে।
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat-box">
+              <strong id="statTotalMembers">৫৬০+</strong>
+              <span>নিবন্ধিত বন্ধু</span>
+            </div>
+            <div class="stat-box">
+              <strong>৮ম</strong>
+              <span>পারিবারিক পুনর্মিলনী</span>
+            </div>
+            <div class="stat-box">
+              <strong id="statResourceCount">০</strong>
+              <span>কেন্দ্রীয় রিসোর্স</span>
+            </div>
+            <div class="stat-box">
+              <strong>৭১ জন</strong>
+              <span>স্মরণে চিরঅম্লান</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <button class="btn btn-gold" onclick="openUploadStudio(event, 'video')">▶ ভিডিও / রিসোর্স আপলোড</button>
+            <a href="#resource-hub" class="btn btn-outline-light">কেন্দ্রীয় রিসোর্স হাব</a>
+            <a href="#directory" class="btn btn-outline-light">সদস্য ডিরেক্টরি</a>
+          </div>
+        </div>
+
+        <!-- Interactive Magazine Cover Showcase Deck -->
+        <div class="hero-showcase">
+          <div class="showcase-stage" id="heroShowcaseStage" onclick="openShowcaseInLightbox()">
+            <img id="heroShowcaseImg" src="./CU 18 Batch/5.jpeg" alt="এসো মিলি প্রাণের উচ্ছ্বাসে — প্রচ্ছদ" />
+            <div class="showcase-overlay-caption">
+              <span id="heroShowcaseTag">ম্যাগাজিন প্রচ্ছদ</span>
+              <h4 id="heroShowcaseTitle">এসো মিলি প্রাণের উচ্ছ্বাসে — চট্টগ্রাম বিশ্ববিদ্যালয় শাটল ট্রেন</h4>
+            </div>
+          </div>
+          <div class="showcase-thumbs">
+            <div class="showcase-thumb active" onclick="setHeroShowcase(0, this)" title="ম্যাগাজিন প্রচ্ছদ">
+              <img src="./CU 18 Batch/5.jpeg" alt="প্রচ্ছদ" />
+            </div>
+            <div class="showcase-thumb" onclick="setHeroShowcase(1, this)" title="ডিরেক্টরি ২০২৪ কভার">
+              <img src="./CU 18 Batch/14.jpeg" alt="ডিরেক্টরি ২০২৪" />
+            </div>
+            <div class="showcase-thumb" onclick="setHeroShowcase(2, this)" title="চবি শাটল ট্রেন">
+              <img src="./CU 18 Batch/Train_Image_1.jpeg" alt="শাটল ট্রেন" />
+            </div>
+            <div class="showcase-thumb" onclick="setHeroShowcase(3, this)" title="নৌকায় মিলনমেলা">
+              <img src="./CU 18 Batch/1.jpeg" alt="নৌকাভ্রমণ" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mosaic-strip"></div>
+
+  <!-- ==========================================================================
+       CENTRALIZED RESOURCE HUB (IMAGE + TEXT + VIDEO + MAGAZINE SCANS)
+       ========================================================================== -->
+  <section id="resource-hub" class="section-block">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-eyebrow">সেন্ট্রালাইজড মিডিয়া ও কনটেন্ট</span>
+          <h2>কেন্দ্রীয় রিসোর্স হাব — ছবি, লেখা ও ভিডিও</h2>
+          <p>ম্যাগাজিন থেকে সংগৃহীত স্ক্যান ও আর্কাইভ এবং নতুন আপলোডকৃত ছবি, প্রবন্ধ ও ভিডিও এক স্থানে সংরক্ষিত</p>
+        </div>
+        <div>
+          <button class="btn btn-crimson" onclick="openUploadStudio(event, 'media')">+ নতুন রিসোর্স যোগ করুন</button>
+        </div>
+      </div>
+
+      <div class="hub-toolbar">
+        <div class="hub-filter-pills">
+          <button class="pill-tab active" onclick="setResourceFilter('all', this)">সকল রিসোর্স</button>
+          <button class="pill-tab" onclick="setResourceFilter('ছবি', this)">ছবি ও ক্যাম্পাস</button>
+          <button class="pill-tab" onclick="setResourceFilter('ম্যাগাজিন স্ক্যান', this)">ম্যাগাজিন পাতা</button>
+          <button class="pill-tab" onclick="setResourceFilter('লেখা', this)">লেখা ও বাণী</button>
+          <button class="pill-tab" onclick="setResourceFilter('ভিডিও', this)">ভিডিও আর্কাইভ</button>
+        </div>
+
+        <div class="hub-quick-actions">
+          <button class="quick-upload-chip" onclick="openUploadStudio(event, 'media')">+ ছবি আপলোড</button>
+          <button class="quick-upload-chip" onclick="openUploadStudio(event, 'post')">+ লেখা / বাণী</button>
+          <button class="quick-upload-chip" onclick="openUploadStudio(event, 'video')">+ ভিডিও লিংক</button>
+        </div>
+      </div>
+
+      <div id="resourceBentoGrid" class="resource-bento-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MEMBER DIRECTORY SECTION (STYLES FROM PAGES 12 & 13)
+       ========================================================================== -->
+  <section id="directory" class="section-block linen-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-eyebrow">ডিরেক্টরি পাতা ১২ ও ১৩</span>
+          <h2>সদস্য ডিরেক্টরি (অ্যাকাউন্টিং ও কার্যনির্বাহী পরিষদ)</h2>
+          <p>ম্যাগাজিন স্ক্যান থেকে নির্ভুলভাবে সংকলিত বন্ধুদের পূর্ণাঙ্গ পরিচয় ও যোগাযোগ তথ্য</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn btn-paper" onclick="openLightbox('./CU 18 Batch/4.jpeg', 'ডিরেক্টরি পাতা ১২ — অ্যাকাউন্টিং বিভাগ')">ম্যাগাজিন পাতা ১২</button>
+          <button class="btn btn-paper" onclick="openLightbox('./CU 18 Batch/2.jpeg', 'ডিরেক্টরি পাতা ১৩ — অ্যাকাউন্টিং বিভাগ')">ম্যাগাজিন পাতা ১৩</button>
+          <button class="btn btn-emerald" onclick="openUploadStudio(event, 'member')">+ নতুন সদস্য যোগ করুন</button>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="নাম, বিভাগ, পেশা, মোবাইল বা ঠিকানা দিয়ে খুঁজুন..." oninput="renderMembers()" />
+        <select id="deptFilter" onchange="renderMembers()">
+          <option value="">সব বিভাগ / গ্রুপ</option>
+          <option value="অ্যাকাউন্টিং">অ্যাকাউন্টিং</option>
+          <option value="কার্যনির্বাহী পরিষদ">কার্যনির্বাহী পরিষদ ২০২৩–২৪</option>
+          <option value="ব্যাচ-১৮ সাধারণ">ব্যাচ-১৮ সাধারণ</option>
+        </select>
+        <select id="bloodFilter" onchange="renderMembers()">
+          <option value="">সব রক্তের গ্রুপ</option>
+          <option value="O+">O+</option>
+          <option value="A+">A+</option>
+          <option value="B+">B+</option>
+          <option value="AB+">AB+</option>
+          <option value="O-">O-</option>
+        </select>
+        <div class="view-toggle">
+          <button id="btnCardView" class="active" onclick="setMemberView('card')">কার্ড</button>
+          <button id="btnTableView" onclick="setMemberView('table')">তালিকা</button>
+        </div>
+      </div>
+
+      <div id="memberGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       EXECUTIVE COMMITTEE & LEADERSHIP TIMELINE (8.jpeg & 3.jpeg)
+       ========================================================================== -->
+  <section id="committee" class="section-block">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-eyebrow">সাংগঠনিক কাঠামো</span>
+          <h2>কার্যনির্বাহী পরিষদ ২০২৩–২৪ ও পূর্ববর্তী নেতৃত্ব</h2>
+          <p>২০১৩ থেকে ২০২৪ পর্যন্ত যাঁদের নেতৃত্বে ব্যাচ-১৮ আজকের সুদৃঢ় অবস্থানে</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button class="btn btn-paper" onclick="openLightbox('./CU 18 Batch/8.jpeg', 'কার্যনির্বাহী পরিষদ ২০২৩-২৪ — মূল পাতা')">কমিটি পাতা দেখুন</button>
+          <button class="btn btn-paper" onclick="openLightbox('./CU 18 Batch/3.jpeg', 'ব্যাচ-১৮ নেতৃত্বের ইতিহাস (২০১৩-২০২২)')">নেতৃত্বের পাতা দেখুন</button>
+        </div>
+      </div>
+
+      <div id="committeeGrid"></div>
+
+      <div class="committee-tier-title" style="margin-top: 36px;">পূর্ববর্তী কার্যনির্বাহী পরিষদ (২০১৩–২০২২)</div>
+      <div id="historyGrid" class="history-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       MESSAGES & UPLOADED ARTICLES SECTION (7.jpeg, 9.jpeg, 10.jpeg)
+       ========================================================================== -->
+  <section id="messages" class="section-block linen-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-eyebrow">সম্পাদকীয় ও বাণী</span>
+          <h2>বাণী, সম্পাদকের কথা ও প্রকাশিত লেখা</h2>
+          <p>উপাচার্য, সভাপতি, সাধারণ সম্পাদক এবং অ্যাডমিন কর্তৃক প্রকাশিত প্রবন্ধ ও স্মৃতিচারণ</p>
+        </div>
+        <div>
+          <button class="btn btn-emerald" onclick="openUploadStudio(event, 'post')">+ নতুন লেখা / বাণী যোগ করুন</button>
+        </div>
+      </div>
+
+      <div id="messagesGrid" class="messages-grid"></div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       IN MEMORIAM / DEDICATION SECTION (11.jpeg, 12.jpeg, 13.jpeg)
+       ========================================================================== -->
+  <section id="memoriam" class="memoriam-section">
+    <div class="container">
+      <div class="memoriam-layout">
+        <div class="memoriam-dedication-card">
+          <img src="./CU 18 Batch/13.jpeg" alt="উৎসর্গ — প্রয়াত বন্ধুদের স্মৃতির উদ্দেশ্যে" onclick="openLightbox('./CU 18 Batch/13.jpeg', 'উৎসর্গ — প্রয়াত বন্ধুদের স্মৃতির উদ্দেশ্যে')" style="cursor:pointer;" />
+          <h3>উৎসর্গ ও চিরন্তন স্মরণ</h3>
+          <p>ব্যাচ-১৮’র এই বিশাল আয়োজনে আমাদের মাঝে যাঁদের আর কখনো পাবো না, তাঁদের অম্লান স্মৃতির উদ্দেশ্যে।</p>
+          <div style="display:flex;gap:10px;justify-content:center;margin-top:14px;flex-wrap:wrap;">
+            <button class="btn btn-outline-light" onclick="openLightbox('./CU 18 Batch/12.jpeg', 'হারানোর তালিকায় (১–৩৫)')">তালিকা পাতা ১</button>
+            <button class="btn btn-outline-light" onclick="openLightbox('./CU 18 Batch/11.jpeg', 'হারানোর তালিকায় (৩৬–৭১)')">তালিকা পাতা ২</button>
+          </div>
+        </div>
+
+        <div class="memoriam-list-box">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;flex-wrap:wrap;gap:8px;">
+            <h3 style="color:var(--ochre-400);font-family:'Tiro Bangla',serif;font-size:1.35rem;">প্রয়াত বন্ধুদের তালিকা (১–৭১)</h3>
+            <span style="font-size:0.82rem;color:#C8C2B6;">ম্যাগাজিন আর্কাইভ থেকে সংরক্ষিত</span>
+          </div>
+          <input type="text" id="memoriamSearch" class="memoriam-search" placeholder="নাম বা বিভাগ দিয়ে খুঁজুন..." oninput="renderMemoriam()" />
+          <div id="memoriamRoster" class="memoriam-roster"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>ব্যাচ-১৮, চট্টগ্রাম বিশ্ববিদ্যালয়</h4>
+          <p>এসো বন্ধুরা, ভালোবাসা এবং নিবিড় বন্ধুত্বে আগামীর পথ চলি। জয়তু ব্যাচ-১৮।</p>
+          <p style="margin-top:8px;font-size:0.84rem;color:#99B2A8;">কেন্দ্রীয় রিসোর্স হাব — সকল ছবি, লেখা, সদস্য তথ্য ও ভিডিও লোকালহোস্টে সংরক্ষিত থাকে।</p>
+        </div>
+        <div>
+          <h4>বিভাগসমূহ</h4>
+          <ul>
+            <li><a href="#resource-hub">কেন্দ্রীয় রিসোর্স হাব</a></li>
+            <li><a href="#directory">সদস্য ডিরেক্টরি</a></li>
+            <li><a href="#committee">কার্যনির্বাহী পরিষদ</a></li>
+            <li><a href="#messages">বাণী ও সম্পাদকের কথা</a></li>
+            <li><a href="#memoriam">উৎসর্গ ও স্মরণ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>রিসোর্স ও ডেটা ম্যানেজমেন্ট</h4>
+          <p style="margin-bottom:10px;">নতুন ছবি, লেখা, সদস্য বা ভিডিও লিংক যুক্ত করতে আপলোড স্টুডিও ব্যবহার করুন।</p>
+          <button class="btn btn-gold" onclick="openUploadStudio(event, 'manage')">ডেটা ম্যানেজমেন্ট ও ব্যাকআপ</button>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © ২০২৪–২০২৬ ব্যাচ-১৮, চট্টগ্রাম বিশ্ববিদ্যালয় | ম্যাগাজিন আর্কাইভ ও কেন্দ্রীয় ডিজিটাল ডিরেক্টরি
+      </div>
+    </div>
+  </footer>
+
+  <!-- MEMBER DETAILS MODAL -->
+  <div id="memberModal" class="modal-backdrop">
+    <div class="modal-box" style="max-width: 620px;">
+      <div class="modal-header">
+        <h3 id="modalMemberName">সদস্যের বিস্তারিত তথ্য</h3>
+        <button class="modal-close" onclick="closeModal('memberModal')">✕</button>
+      </div>
+      <div id="modalMemberBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- UPLOAD STUDIO MODAL (IMAGE, TEXT, VIDEO, MEMBER, MANAGE) -->
+  <div id="uploadModal" class="modal-backdrop">
+    <div class="modal-box" style="max-width: 820px;">
+      <div class="modal-header">
+        <h3>কেন্দ্রীয় রিসোর্স আপলোড স্টুডিও (Localhost Synced)</h3>
+        <button class="modal-close" onclick="closeModal('uploadModal')">✕</button>
+      </div>
+      <div id="uploadModalContent" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX / READER MODAL (IMAGE ZOOM, ARTICLE READER, ON-SITE VIDEO THEATER) -->
+  <div id="lightboxModal" class="modal-backdrop">
+    <div class="modal-box" style="max-width: 920px;">
+      <div class="modal-header">
+        <h3 id="lightboxTitle">প্রিভিউ</h3>
+        <button class="modal-close" onclick="closeLightbox()">✕</button>
+      </div>
+      <div id="lightboxBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toastBanner" class="toast-banner"></div>
+
+  <script>
+    /* ==========================================================================
+       1. YOUTUBE URL PARSER & HELPERS
+       ========================================================================== */
+    function extractYouTubeId(input) {
+      if (!input) return null;
+      const str = input.trim();
+      if (/^[a-zA-Z0-9_-]{11}$/.test(str)) return str;
+      try {
+        const url = new URL(str.startsWith('http') ? str : 'https://' + str);
+        const host = url.hostname.replace(/^www\./, '');
+        if (host === 'youtu.be') {
+          const id = url.pathname.split('/').filter(Boolean)[0];
+          return id && id.length >= 11 ? id.slice(0, 11) : null;
+        }
+        if (host.endsWith('youtube.com') || host.endsWith('youtube-nocookie.com')) {
+          const v = url.searchParams.get('v');
+          if (v && v.length >= 11) return v.slice(0, 11);
+          const parts = url.pathname.split('/').filter(Boolean);
+          const markers = ['embed', 'shorts', 'live', 'v'];
+          for (const marker of markers) {
+            const idx = parts.indexOf(marker);
+            if (idx !== -1 && parts[idx + 1]) {
+              return parts[idx + 1].slice(0, 11);
+            }
+          }
+        }
+      } catch (e) {
+        const regex = /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([a-zA-Z0-9_-]{11})/;
+        const match = str.match(regex);
+        if (match) return match[1];
+      }
+      return null;
+    }
+
+    function getEmbedVideoUrl(videoId) {
+      return `https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1&playsinline=1`;
+    }
+
+    function getVideoThumbUrl(videoId) {
+      return `https://img.youtube.com/vi/${videoId}/hqdefault.jpg`;
+    }
+
+    function escapeHtml(str) {
+      if (str === null || str === undefined) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toastBanner');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.remove('show'), 3400);
+    }
+
+    function createMemberAvatarSVG(name, dept, accentColor) {
+      const initial = (name || 'ব').trim().charAt(0) || 'ব';
+      const bg = accentColor || '#165B40';
+      return `data:image/svg+xml;utf8,` + encodeURIComponent(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+          <rect width="120" height="120" fill="#E2EFEA"/>
+          <rect x="0" y="0" width="120" height="10" fill="${bg}"/>
+          <circle cx="60" cy="44" r="24" fill="${bg}"/>
+          <text x="60" y="53" font-size="26" font-family="sans-serif" font-weight="bold" fill="#FFFFFF" text-anchor="middle">${initial}</text>
+          <path d="M20 120 C20 84 100 84 100 120 Z" fill="#16222E"/>
+          <rect x="30" y="94" width="60" height="18" rx="4" fill="#D99B26"/>
+          <text x="60" y="107" font-size="10.5" font-family="sans-serif" font-weight="bold" fill="#16222E" text-anchor="middle">${(dept || 'ব্যাচ-১৮').slice(0, 11)}</text>
+        </svg>
+      `);
+    }
+
+    /* ==========================================================================
+       2. HERO SHOWCASE & SEED DATA FROM CU 18 BATCH MAGAZINE SCANS
+       ========================================================================== */
+    const HERO_SHOWCASE_ITEMS = [
+      {
+        src: './CU 18 Batch/5.jpeg',
+        tag: 'ম্যাগাজিন প্রচ্ছদ',
+        title: 'এসো মিলি প্রাণের উচ্ছ্বাসে — চট্টগ্রাম বিশ্ববিদ্যালয় শাটল ট্রেন'
+      },
+      {
+        src: './CU 18 Batch/14.jpeg',
+        tag: 'ডিরেক্টরি ২০২৪',
+        title: 'ডিরেক্টরি ২০২৪ | ব্যাচ ১৮ | চট্টগ্রাম বিশ্ববিদ্যালয়'
+      },
+      {
+        src: './CU 18 Batch/Train_Image_1.jpeg',
+        tag: 'ক্যাম্পাস স্মৃতি',
+        title: 'চট্টগ্রাম বিশ্ববিদ্যালয় স্টেশনে ঐতিহ্যবাহী শাটল ট্রেন'
+      },
+      {
+        src: './CU 18 Batch/1.jpeg',
+        tag: 'পুনর্মিলনী মুহূর্ত',
+        title: 'সবুজ নদীর বুকে নৌকায় ব্যাচ-১৮ বন্ধুদের প্রাণবন্ত আড্ডা'
+      }
+    ];
+    let currentShowcaseIdx = 0;
+
+    function setHeroShowcase(idx, thumbEl) {
+      currentShowcaseIdx = idx;
+      const item = HERO_SHOWCASE_ITEMS[idx];
+      if (!item) return;
+      document.getElementById('heroShowcaseImg').src = item.src;
+      document.getElementById('heroShowcaseTag').textContent = item.tag;
+      document.getElementById('heroShowcaseTitle').textContent = item.title;
+      document.querySelectorAll('.showcase-thumb').forEach(t => t.classList.remove('active'));
+      if (thumbEl) thumbEl.classList.add('active');
+    }
+
+    function openShowcaseInLightbox() {
+      const item = HERO_SHOWCASE_ITEMS[currentShowcaseIdx];
+      if (item) openLightbox(item.src, item.title);
+    }
+
+    const DEPARTED_FRIENDS = [
+      '১. বন্ধু মাহবুবুর রহমান চৌধুরী বাবুল - অ্যাকাউন্টিং',
+      '২. বন্ধু সুমা ইসলাম - অ্যাকাউন্টিং',
+      '৩. বন্ধু বেবি - অ্যাকাউন্টিং',
+      '৪. বন্ধু ওমর ফারুক - অ্যাকাউন্টিং',
+      '৫. বন্ধু আবছার উদ্দিন - অ্যাকাউন্টিং',
+      '৬. বন্ধু আবুল খায়ের - অ্যাকাউন্টিং',
+      '৭. বন্ধু করিম উল্লাহ - অ্যাকাউন্টিং',
+      '৮. বন্ধু নুরুল কায়সার বেলাল - অ্যাকাউন্টিং',
+      '৯. বন্ধু শাহ লেয়াকুর রহমান আজাদ - অ্যাকাউন্টিং',
+      '১০. বন্ধু কমলেশ চন্দ্র পাল - অ্যাকাউন্টিং',
+      '১১. বন্ধু হিসামুদ্দীন - অ্যাকাউন্টিং',
+      '১২. বন্ধু মাহবুবুর রহমান চৌং - অ্যাকাউন্টিং',
+      '১৩. বন্ধু আবুল খায়ের - অ্যাকাউন্টিং',
+      '১৪. বন্ধু বিজন কুমার রায় চৌধুরী - অ্যাকাউন্টিং',
+      '১৫. বন্ধু শাহাদাত হোসেন ভূঁইয়া - অ্যাকাউন্টিং',
+      '১৬. বন্ধু আবদুল কাইয়ুম - অ্যাকাউন্টিং',
+      '১৭. বন্ধু ইউসুফ আলী - অ্যাকাউন্টিং',
+      '১৭. বন্ধু মানিক দত্ত - বাংলা',
+      '১৮. বন্ধু মাহমুদা বেগম মুন্নি - বাংলা',
+      '১৯. বন্ধু শামীমা আক্তার - বাংলা',
+      '২০. বন্ধু কামরুজ্জামান - কেমিস্ট্রি',
+      '২১. বন্ধু শিব নারায়ন পাল - কেমিস্ট্রি',
+      '২২. বন্ধু শাহাদাত হোসেন - ম্যানেজমেন্ট',
+      '২৩. বন্ধু মো: জসিম উদ্দিন - ম্যানেজমেন্ট',
+      '২৪. বন্ধু সেলিম উল্ল্যাহ - ম্যানেজমেন্ট',
+      '২৫. বন্ধু আরঙ্গজেব মিতু - ম্যানেজমেন্ট',
+      '২৬. বন্ধু মনির আহমদ - ম্যানেজমেন্ট',
+      '২৭. বন্ধু আনিসুর রহমান চৌধুরী - ম্যানেজমেন্ট',
+      '২৮. বন্ধু তৌহিদুল আনোয়ার - ইকোনোমিক্স',
+      '২৯. বন্ধু সিরাজ উদ দৌলা চৌধুরী - ইকোনোমিক্স',
+      '৩০. বন্ধু মো: সেলিম - ইকোনোমিক্স',
+      '৩১. বন্ধু হোসাইন সরোওয়ার্দি - ইকোনোমিক্স',
+      '৩২. বন্ধু আবদুল্লাহ আল মুবিন চৌধুরী - ইকোনোমিক্স',
+      '৩৩. বন্ধু মফিজুল ইসলাম - ইংলিশ',
+      '৩৪. বন্ধু মো: নাসিম - ইংলিশ',
+      '৩৫. বন্ধু মনোতোষ ঘোষ - ফরেস্ট্রি',
+      '৩৬. বন্ধু আবদুল কাদের - ফরেস্ট্রি',
+      '৩৭. বন্ধু ফখরুল ইসলাম টিটু - হিস্টোরি',
+      '৩৮. বন্ধু শাখাওয়াত হোসেন - হিস্টোরি',
+      '৩৯. বন্ধু মো: ইয়াহিয়া - হিস্টোরি',
+      '৪০. বন্ধু মো: নুরুল আমিন - হিস্টোরি',
+      '৪১. বন্ধু সাখাওয়াত হোসেন মন্টু - হিস্টোরি',
+      '৪২. বন্ধু আবুল বরকত আলী লাবু - হিস্টোরি',
+      '৪৩. বন্ধু মোজাম্মেল হোসেন কাঞ্চন - ইসঃ হিঃ এন্ড কালচার',
+      '৪৪. বন্ধু সফিউল আলম তারফদার - ম্যাথমেটিক্স',
+      '৪৫. বন্ধু আবু সায়েদ মৃধা - ম্যাথমেটিক্স',
+      '৪৬. বন্ধু তোফাজ্জেল হোসেইন মানিক - ম্যাথমেটিক্স',
+      '৪৭. বন্ধু হিরণ্ময় - মেরিন সাইন্স',
+      '৪৮. বন্ধু মো: শাহাবউদ্দিন - ফিজিক্স',
+      '৪৯. বন্ধু মনোজ চৌধুরী - ফিজিক্স',
+      '৫০. বন্ধু নুরুল আলম হিটলার - ফিজিক্স',
+      '৫১. বন্ধু মজিবুর রহমান - ফিজিক্স',
+      '৫২. বন্ধু চপল - ফিজিক্স',
+      '৫৩. বন্ধু মো: কামাল উদ্দিন - ফিলোসোফি',
+      '৫৪. বন্ধু রকিব হোসেন রুমি - ফিলোসোফি',
+      '৫৫. বন্ধু শামসুল হক প্রিন্স - পাবলিক অ্যাডঃ',
+      '৫৬. বন্ধু মোয়াজ্জেম হোসেন - পাবলিক অ্যাডঃ',
+      '৫৭. বন্ধু মো: আরশাদ - পাবলিক অ্যাডঃ',
+      '৫৮. বন্ধু রজত - পাবলিক অ্যাডঃ',
+      '৫৯. বন্ধু সফিকুল ইসলাম - সোসিওলজি',
+      '৬০. বন্ধু ইলিয়াস ভূঁইয়া - সোসিওলজি',
+      '৬১. বন্ধু দেলোয়ার হোসেন - সোসিওলজি',
+      '৬২. বন্ধু কাওসার মোহাম্মদ ইদ্রিস - সোসিওলজি',
+      '৬৩. বন্ধু মো: আলাউদ্দিন - সোসিওলজি',
+      '৬৪. বন্ধু মো: বেলাল - সোসিওলজি',
+      '৬৫. বন্ধু মো: আসাদ - সোসিওলজি',
+      '৬৬. বন্ধু মো: খোরশেদ আলম - স্ট্যাটিসটিক্স',
+      '৬৭. বন্ধু এমদাদুল ইসলাম - স্ট্যাটিসটিক্স',
+      '৬৮. বন্ধু জাহাঙ্গীর আলম - স্ট্যাটিসটিক্স',
+      '৬৯. বন্ধু শামসুল হক চৌধুরী - স্ট্যাটিসটিক্স',
+      '৭০. বন্ধু জীবন কুমার দে - স্ট্যাটিসটিক্স',
+      '৭১. বন্ধু ফরিদা ইয়াসমিন - জুলজি'
+    ];
+
+    const DEFAULT_DATA = {
+      members: [
+        {
+          id: 'm1',
+          name: 'সুপতি কান্তি দত্ত (দেবাশীষ)',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'প্রাক্তন সভাপতি (২০১৩–১৪)',
+          dob: '১০/০৪/১৯৬৫ খ্রি.',
+          profession: 'চেয়ারম্যান, অ্যাকাউন্টিং বিভাগ, ইসলামিয়া কলেজ, চট্টগ্রাম',
+          address: '১২৯, আশেকী ভবন, সদরঘাট, চট্টগ্রাম',
+          blood: 'O+',
+          mobile: '০১৮১৩-১৭৪১৫০, ০১৯৯১-৯৫৩৩২২',
+          email: '',
+          spouse: 'দীপা দাশ (B+)',
+          children: 'ময়ুরাক্ষী দত্ত (ধারা) (A+), মৃত্তিকা দত্ত (সারা) (A+)',
+          photo: ''
+        },
+        {
+          id: 'm2',
+          name: 'দর্পন কান্তি দে',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'সদস্য',
+          dob: '০৮/০৭/১৯৬৫ খ্রি.',
+          profession: 'ম্যানেজিং ডিরেক্টর, এসআরএস বিজনেস সেন্টার, ৮৫/১-বি, পুরানা পল্টন লেন, ঢাকা-১০০০',
+          address: '১৫-মায়াকানন, বাসাবো, সবুজবাগ, ঢাকা-১২১৪',
+          blood: 'A+',
+          mobile: '০১৬১২-৫৫৮২২৫',
+          email: 'darpandey123@gmail.com',
+          spouse: 'জলি দে (O+)',
+          children: 'স্নিগ্ধা দে (দোলা) (A+), দুর্জয় দে (O-)',
+          photo: ''
+        },
+        {
+          id: 'm3',
+          name: 'দীপঙ্কর চৌধুরী',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'সদস্য',
+          dob: '১০/০৪/১৯৬৩ খ্রি.',
+          profession: 'আয়কর আইনজীবী, দুদু মিঞা মার্কেট (৪র্থ তলা), ২৪১, টেরীবাজার, চট্টগ্রাম',
+          address: 'গ্রাম ও পো: কেলিশহর, থানা: পটিয়া, জেলা: চট্টগ্রাম',
+          blood: 'B+',
+          mobile: '০১৮১৯-৩৪৫২৬০',
+          email: 'dipankar5555@yahoo.com',
+          spouse: 'শ্রীমতি সঞ্চিতা চৌধুরী (B+)',
+          children: 'শ্রীমান ধ্রুবজিত চৌধুরী, শ্রীমতী অদ্রিজা চৌধুরী',
+          photo: ''
+        },
+        {
+          id: 'm4',
+          name: 'অঞ্জন কুমার ভট্টাচার্য্য',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'অর্থ সম্পাদক (২০২১–২২)',
+          dob: '১৮/০৬/১৯৬৫ খ্রি.',
+          profession: 'চিফ ফিন্যান্সিয়াল অফিসার (সিএফও), রিজেন্ট টেক্সটাইল মিলস লিমিটেড',
+          address: 'চট্টগ্রাম',
+          blood: 'AB+',
+          mobile: '০১৭১১-৭৫০৫২৮',
+          email: 'anjan.rtml@gmail.com',
+          spouse: 'সুদীপ্তা ভট্টাচার্য্য (B+)',
+          children: 'অর্নব ভট্টাচার্য্য (O+)',
+          photo: ''
+        },
+        {
+          id: 'm5',
+          name: 'মোঃ সোহরাব হোসেন',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'সদস্য',
+          dob: '১৪/১১/১৯৬৪',
+          profession: 'অতিরিক্ত পরিচালক, বাংলাদেশ ব্যাংক, চট্টগ্রাম',
+          address: "'শাল্মলী', বাড়ি নং-৪, গ্রীনভিউ হাউজিং সোসাইটি, ওয়াজেদিয়া, পাঁচলাইশ ৩নং ওয়ার্ড, বায়েজিদ বোস্তামী, চট্টগ্রাম",
+          blood: 'A+',
+          mobile: '০১৭৪২-৭২১২০২',
+          email: 'sohrabipad@gmail.com',
+          spouse: 'স্বপ্না আক্তার (B+)',
+          children: 'আসীর হামীম জিশান (AB+), নৌশিন নাওয়াল দিহান (A+), নৌশিন শাওলী নিহা (AB+)',
+          photo: ''
+        },
+        {
+          id: 'm6',
+          name: 'মোহাম্মদ শফিউল আজম',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'সদস্য',
+          dob: '০৫/১০/১৯৬৫',
+          profession: 'মহাব্যবস্থাপক, বাংলাদেশ কৃষি ব্যাংক স্টাফ কলেজ, মিরপুর-১৩, ঢাকা-১২১৬',
+          address: 'এটিকেট খুলশী কমপ্লেক্স, ফ্ল্যাট নং- ডি/৪, রোড নং-০১, ব্লক-বি, লেন নং-০৩, দক্ষিণ খুলশী, চট্টগ্রাম-৪২২৫',
+          blood: 'A+',
+          mobile: '০১৮১৪-৭৩১৪৬৭, ০১৭১৩-০০৯৫২৮',
+          email: 'azambk65@gmail.com',
+          spouse: 'মোছাঃ ইসমত আরা (AB+)',
+          children: 'নিমফিয়া আজম নাফি (AB+), ফাবিহা আজম (AB+)',
+          photo: ''
+        },
+        {
+          id: 'm7',
+          name: 'মোঃ এয়াছিন ছিদ্দিকী',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'সদস্য',
+          dob: '০১/০৩/১৯৬৩',
+          profession: 'ভাইস প্রেসিডেন্ট, যমুনা ব্যাংক লি., প্রধান কার্যালয়, ঢাকা',
+          address: 'এফ-৩৮, কল্পলোক আ/এ, বাকলিয়া, চট্টগ্রাম',
+          blood: 'O+',
+          mobile: '০১৭১৩-৩২৯৩৩৬',
+          email: 'yasinsiddiqui6817@gmail.com',
+          spouse: 'হাসিনা ছিদ্দিকী (O+)',
+          children: 'শাদমান সাকিব ছিদ্দিকী (O+), তাসনিম ছিদ্দিকী (O+), নওশীন ছিদ্দিকী (O+), সামিহা ছিদ্দিকী (O+)',
+          photo: ''
+        },
+        {
+          id: 'm8',
+          name: 'মোহাম্মদ আবুল হাশেম',
+          dept: 'অ্যাকাউন্টিং',
+          role: 'সদস্য',
+          dob: '০৩/১১/১৯৬৪',
+          profession: 'হিসাবরক্ষক (অবসর), U. A. E.',
+          address: '১১১/১১২ মিসম্যাক করিম, ফ্ল্যাট নং- ১৩, চাঁদমারী রোড, চট্টগ্রাম',
+          blood: 'A+',
+          mobile: '০১৮৭৮-৩৭৩৯৯৪',
+          email: '',
+          spouse: 'নিশাত নাছরিন (A+)',
+          children: 'ফাহিম, বেলাল আহমদ, মাহাদী',
+          photo: ''
+        },
+        {
+          id: 'm9',
+          name: 'তৃষিত চৌধুরী, এফসিএ',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'সভাপতি (২০২৩–২৪)',
+          tier: 'top',
+          dob: '',
+          profession: 'চার্টার্ড অ্যাকাউন্ট্যান্ট (এফসিএ)',
+          address: 'চট্টগ্রাম / ঢাকা',
+          blood: 'B+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm10',
+          name: 'মো. সফিকুল ইসলাম',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'সহ-সভাপতি (২০২৩–২৪)',
+          tier: 'top',
+          dob: '',
+          profession: 'ব্যবসায়ী / পেশাজীবী',
+          address: 'চট্টগ্রাম',
+          blood: 'O+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm11',
+          name: 'গাজী ইকবাল মাহমুদ',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'অর্থ সম্পাদক (২০২৩–২৪)',
+          tier: 'top',
+          dob: '',
+          profession: 'পেশাজীবী',
+          address: 'চট্টগ্রাম',
+          blood: 'A+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm12',
+          name: 'মোহাম্মদ হারুনুর রশীদ',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'সাধারণ সম্পাদক (২০২৩–২৪)',
+          tier: 'top',
+          dob: '',
+          profession: 'সম্পাদক, ডিরেক্টরি ব্যাচ-১৮',
+          address: 'চট্টগ্রাম',
+          blood: 'O+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: './CU 18 Batch/6.jpeg'
+        },
+        {
+          id: 'm13',
+          name: 'এনামুল হক মিলন',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'দপ্তর, প্রকাশনা ও প্রচার সম্পাদক',
+          tier: 'secretaries',
+          dob: '',
+          profession: '',
+          address: 'চট্টগ্রাম',
+          blood: 'B+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm14',
+          name: 'সাবিরা সুলতানা বীণা',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'সাংস্কৃতিক সম্পাদক',
+          tier: 'secretaries',
+          dob: '',
+          profession: '',
+          address: 'চট্টগ্রাম',
+          blood: 'A+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm15',
+          name: 'নুরদ্দীন চৌধুরী বাবুল',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'নির্বাহী সদস্য',
+          tier: 'exec',
+          dob: '',
+          profession: '',
+          address: 'চট্টগ্রাম',
+          blood: 'O+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm16',
+          name: 'আব্দুল্লাহ আল মোবিন চৌধুরী',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'নির্বাহী সদস্য',
+          tier: 'exec',
+          dob: '',
+          profession: '',
+          address: 'চট্টগ্রাম',
+          blood: 'B+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm17',
+          name: 'মেহেরুন নেছা বেগম শিমুল',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'নির্বাহী সদস্য',
+          tier: 'exec',
+          dob: '',
+          profession: '',
+          address: 'চট্টগ্রাম',
+          blood: 'O+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm18',
+          name: 'নুরুল আলম চৌধুরী মুক্তা',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'নির্বাহী সদস্য',
+          tier: 'exec',
+          dob: '',
+          profession: '',
+          address: 'চট্টগ্রাম',
+          blood: 'A+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        },
+        {
+          id: 'm19',
+          name: 'গোলাম কিবরিয়া',
+          dept: 'কার্যনির্বাহী পরিষদ',
+          role: 'নির্বাহী সদস্য',
+          tier: 'exec',
+          dob: '',
+          profession: '',
+          address: 'চট্টগ্রাম',
+          blood: 'AB+',
+          mobile: '',
+          email: '',
+          spouse: '',
+          children: '',
+          photo: ''
+        }
+      ],
+      history: [
+        {
+          year: '২০১৩–২০১৪',
+          president: 'এস কে দত্ত (দেবাশীষ)',
+          treasurer: '—',
+          secretary: 'মোঃ নুরুল আলম চৌধুরী'
+        },
+        {
+          year: '২০১৫–২০১৭',
+          president: 'বিজন পাল',
+          treasurer: 'আবদুল্লাহ আল মাহমুদ চৌধুরী (আজাদ)',
+          secretary: 'দাউদ আব্দুল্লাহ আল হারুন (লিটন)'
+        },
+        {
+          year: '২০১৮–২০২০',
+          president: 'মোঃ মশিউজ্জামান',
+          treasurer: 'মোঃ আক্তারুজ্জামান',
+          secretary: 'মোঃ এনায়েত উল্লাহ্'
+        },
+        {
+          year: '২০২১–২০২২',
+          president: 'মোঃ নওয়াব আসলাম হাবীব (পাপ্পু)',
+          treasurer: 'অঞ্জন কুমার ভট্টাচার্য্য',
+          secretary: 'ফারহান এ আলম খান'
+        }
+      ],
+      messages: [
+        {
+          id: 'msg1',
+          title: 'সম্পাদকের কিছু কথা',
+          author: 'মোহাম্মদ হারুনুর রশীদ',
+          role: 'সাধারণ সম্পাদক, ব্যাচ-১৮',
+          portrait: './CU 18 Batch/6.jpeg',
+          scanSrc: './CU 18 Batch/7.jpeg',
+          body: `চট্টগ্রাম বিশ্ববিদ্যালয় এলামনাইদের আলোকিত একটি অংশ ব্যাচ-১৮। শিক্ষা, সংস্কৃতি, রাজনীতি, অর্থনীতি-সহ সব সেক্টরে ব্যাচের সতীর্থরা সরব। বন্ধুদের বন্ধনে সবাইকে ধরে রাখার লক্ষ্যেই ডিরেক্টরি করা। সম্পাদনার কাজটি চ্যালেঞ্জিং হলেও উপভোগ্য ছিলো।\nব্যাচের সকল বন্ধুদের ডিরেক্টরির পাতায় পাতায় ধরে রাখার চেষ্টার সুবাদে বন্ধুত্ব আরও নিবিড় হয়েছে। ব্যাচ-১৮ এখন বন্ধুত্বে ভালোবাসায় নির্ভর থাকার একমাত্র ঠিকানা।\nপ্রথমবার বন্ধু সংখ্যা ৩৪৯ জন ছিলো। বন্ধু পাগল কজন সতীর্থের অকৃত্রিম সহযোগিতায় এবার বন্ধু সংখ্যা ৫৬০ জনে উন্নীত হলো। ডিরেক্টরির পাতা থেকে প্রয়াত বন্ধুদের ছবি তুলে নিতে গিয়ে অশ্রু সংবরণ করতে পারছিলাম না। তাদের অম্লান স্মৃতির প্রতি শ্রদ্ধা জানিয়ে আত্মার শান্তি কামনা করি।`,
+          signature: 'জয়তু ব্যাচ-১৮ — মোহাম্মদ হারুনুর রশীদ'
+        },
+        {
+          id: 'msg2',
+          title: 'বাণী (সভাপতির বক্তব্য)',
+          author: 'তৃষিত চৌধুরী, এফসিএ',
+          role: 'সভাপতি, ব্যাচ-১৮',
+          portrait: '',
+          scanSrc: './CU 18 Batch/9.jpeg',
+          body: `ব্যাচ-১৮ চট্টগ্রাম বিশ্ববিদ্যালয়। কীভাবে যেন মিলে গেল ব্যাচ আর বয়সের সন্ধিক্ষণ। সে কারণেই হয়তো প্রাক্তন চবিয়ানদের মধ্যে ব্যাচ-১৮ এখনও সেই ১৮'তেই রয়ে গেল। টেকনাফ/কক্সবাজার-তেঁতুলিয়া/পঞ্চগড় আর থানচি/বান্দরবান-শিবগঞ্জ/চাঁপাইনবাবগঞ্জ প্রান্ত থেকে ছাত্ররা এসে উচ্চশিক্ষার জন্য মিলিত হলো পাহাড়-অরণ্য, বন-জঙ্গল, ঝরনা-বন্যায় বেষ্টিত চট্টগ্রাম বিশ্ববিদ্যালয়ে।\nবিশ্ববিদ্যালয় জীবন শেষ করে জীবনযুদ্ধে লিপ্ত হয়েও আমরা হারিয়ে যাইনি। আমাদের মধ্যে অনেকেই বাংলাদেশ সরকারের সাংবিধানিক পদসহ দেশ-বিদেশের সর্বোচ্চ বিদ্যাপীঠে প্রশাসন পরিচালনা ও শিক্ষাদান পেশায় নিজেদেরকে সম্পৃক্ত করেছেন। ২০১২ সালে কিছু বন্ধুর অকল্পনীয় পরিশ্রমে পুনঃস্বরূপ উন্মোচন হয়, যার রেশ এখনও বহমান।`,
+          signature: 'তৃষিত চৌধুরী, এফসিএ — সভাপতি, ব্যাচ-১৮'
+        },
+        {
+          id: 'msg3',
+          title: 'বাণী (উপাচার্যের শুভেচ্ছা বক্তব্য)',
+          author: 'প্রফেসর ড. শিরীণ আখতার',
+          role: 'উপাচার্য, চট্টগ্রাম বিশ্ববিদ্যালয়',
+          portrait: '',
+          scanSrc: './CU 18 Batch/10.jpeg',
+          body: `নৈসর্গিক সৌন্দর্যমণ্ডিত দেশের অন্যতম বিদ্যাপীঠ চট্টগ্রাম বিশ্ববিদ্যালয়। প্রতিষ্ঠালগ্ন থেকেই এ বিশ্ববিদ্যালয় শিক্ষা ও গবেষণার পাশাপাশি একটি জ্ঞানভিত্তিক সমাজ বিনির্মাণ ও মানব-সম্পদ উৎপাদনে নিষ্ঠার সাথে কাজ করে যাচ্ছে। চট্টগ্রাম বিশ্ববিদ্যালয়ের ১৮তম ব্যাচ তাদের ৮ম পারিবারিক পুনর্মিলনী অনুষ্ঠান উপলক্ষে 'ডিরেক্টরি' প্রকাশ করতে যাচ্ছে জেনে আমি অত্যন্ত আনন্দিত।\nআমি বিশ্বাস করি ১৮তম ব্যাচের ৮ম পারিবারিক পুনর্মিলনী অনুষ্ঠানের মধ্য দিয়ে প্রাক্তন সতীর্থদের মাঝে মৈত্রীর বন্ধন-চর্চার অপূর্ব সুযোগ তৈরি হবে।`,
+          signature: 'প্রফেসর ড. শিরীণ আখতার — উপাচার্য, চট্টগ্রাম বিশ্ববিদ্যালয়'
+        }
+      ],
+      resources: [
+        {
+          id: 'r1',
+          kind: 'ছবি',
+          category: 'পুনর্মিলনী',
+          title: 'নৌকায় ব্যাচ-১৮ বন্ধুদের প্রাণবন্ত মিলনমেলা',
+          author: 'ম্যাগাজিন আর্কাইভ',
+          description: 'সবুজ নদীর বুকে নৌকায় হাসি-আড্ডায় মেতে ওঠা চট্টগ্রাম বিশ্ববিদ্যালয়ের ব্যাচ-১৮ এর বন্ধুরা।',
+          src: './CU 18 Batch/1.jpeg',
+          createdAt: 'ম্যাগাজিন স্ক্যান'
+        },
+        {
+          id: 'r2',
+          kind: 'ছবি',
+          category: 'ক্যাম্পাস ও ট্রেন',
+          title: 'চট্টগ্রাম বিশ্ববিদ্যালয় শাটল ট্রেন ও স্টেশন',
+          author: 'ক্যাম্পাস সংগ্রহ',
+          description: 'আমাদের প্রিয় চট্টগ্রাম বিশ্ববিদ্যালয় স্টেশন প্ল্যাটফর্মে দাঁড়িয়ে থাকা শাটল ট্রেনের স্মৃতিময় দৃশ্য।',
+          src: './CU 18 Batch/Train_Image_1.jpeg',
+          createdAt: 'ক্যাম্পাস ছবি'
+        },
+        {
+          id: 'r3',
+          kind: 'ছবি',
+          category: 'ক্যাম্পাস ও ট্রেন',
+          title: 'সবুজ অরণ্যের ভেতর দিয়ে ছুটে চলা শাটল ট্রেন',
+          author: 'ক্যাম্পাস সংগ্রহ',
+          description: 'চট্টগ্রাম বিশ্ববিদ্যালয়ের সবুজ পাহাড় ও গাছপালার বুক চিরে এগিয়ে আসা আইকনিক শাটল ট্রেন।',
+          src: './CU 18 Batch/Train_Image_2.png',
+          createdAt: 'ক্যাম্পাস ছবি'
+        },
+        {
+          id: 'r4',
+          kind: 'ছবি',
+          category: 'ক্যাম্পাস ও ট্রেন',
+          title: 'সবুজে ঘেরা চট্টগ্রাম বিশ্ববিদ্যালয় — ড্রোন ভিউ',
+          author: 'ক্যাম্পাস সংগ্রহ',
+          description: 'পাহাড়-অরণ্য ও প্রকৃতিঘেরা চবি ক্যাম্পাসের আকাশছোঁয়া মনোরম দৃশ্য।',
+          src: './CU 18 Batch/vasity_drone_view.png',
+          createdAt: 'ড্রোন ভিউ'
+        },
+        {
+          id: 'r5',
+          kind: 'ম্যাগাজিন স্ক্যান',
+          category: 'ম্যাগাজিন পাতা',
+          title: 'এসো মিলি প্রাণের উচ্ছ্বাসে — প্রচ্ছদ চিত্রকর্ম',
+          author: 'ডিরেক্টরি ম্যাগাজিন',
+          description: 'ম্যাগাজিনের মূল রঙিন প্রচ্ছদ যেখানে চবি স্টেশন, শাটল ট্রেন ও ব্যাচ-১৮ লোগো স্থান পেয়েছে।',
+          src: './CU 18 Batch/5.jpeg',
+          createdAt: 'প্রচ্ছদ পাতা'
+        },
+        {
+          id: 'r6',
+          kind: 'ম্যাগাজিন স্ক্যান',
+          category: 'ম্যাগাজিন পাতা',
+          title: 'ডিরেক্টরি ২০২৪ — মূল প্রচ্ছদ',
+          author: 'ডিরেক্টরি ম্যাগাজিন',
+          description: 'সোনালী আলোর আবহে রকিং চেয়ার ও নস্টালজিক আবহ নিয়ে ডিরেক্টরি ২০২৪-এর বিশেষ প্রচ্ছদ।',
+          src: './CU 18 Batch/14.jpeg',
+          createdAt: 'ডিরেক্টরি প্রচ্ছদ'
+        },
+        {
+          id: 'r7',
+          kind: 'ম্যাগাজিন স্ক্যান',
+          category: 'ম্যাগাজিন পাতা',
+          title: 'কার্যনির্বাহী পরিষদ ২০২৩–২৪ (ম্যাগাজিন পাতা)',
+          author: 'ডিরেক্টরি ম্যাগাজিন',
+          description: 'সভাপতি তৃষিত চৌধুরী, সাধারণ সম্পাদক হারুনুর রশীদসহ পূর্ণাঙ্গ কমিটির মূল ম্যাগাজিন পাতা।',
+          src: './CU 18 Batch/8.jpeg',
+          createdAt: 'ম্যাগাজিন স্ক্যান'
+        },
+        {
+          id: 'r8',
+          kind: 'ম্যাগাজিন স্ক্যান',
+          category: 'ম্যাগাজিন পাতা',
+          title: '২০১৩–২০২২ নেতৃত্বের ইতিহাস (ম্যাগাজিন পাতা)',
+          author: 'ডিরেক্টরি ম্যাগাজিন',
+          description: 'ব্যাচ-১৮ যাঁদের নেতৃত্বে আজকের অবস্থানে — ৪ মেয়াদের সভাপতি, অর্থ-সম্পাদক ও সাধারণ সম্পাদক।',
+          src: './CU 18 Batch/3.jpeg',
+          createdAt: 'ম্যাগাজিন স্ক্যান'
+        },
+        {
+          id: 'r9',
+          kind: 'ভিডিও',
+          category: 'ভিডিও আর্কাইভ',
+          title: 'চট্টগ্রাম বিশ্ববিদ্যালয় ও ব্যাচ-১৮ স্মৃতিময় ভিডিও',
+          author: 'কেন্দ্রীয় ভিডিও আর্কাইভ',
+          description: 'ওয়েবসাইটের ভেতরেই সরাসরি প্লেযোগ্য ডেমো ভিডিও। আপলোড স্টুডিও থেকে নতুন ভিডিও লিংক বা ফাইল যোগ করা যাবে।',
+          videoSourceType: 'embed',
+          youtubeId: 'cDhaAXDq_ek',
+          videoUrl: 'https://www.youtube.com/watch?v=cDhaAXDq_ek',
+          createdAt: 'ভিডিও আর্কাইভ'
+        }
+      ]
+    };
+
+    /* ==========================================================================
+       3. DUAL LOCALHOST PERSISTENCE (SERVER API + INDEXEDDB + LOCALSTORAGE)
+       ========================================================================== */
+    const DB_NAME = 'Batch18CentralDB';
+    const DB_STORE = 'state';
+    const LS_KEY = 'batch18_cu_central_v3';
+
+    let appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+    let serverAvailable = false;
+    let activeResourceFilter = 'all';
+    let memberViewMode = 'card';
+    let activeUploadTab = 'media';
+
+    function openIDB() {
+      return new Promise((resolve, reject) => {
+        if (!window.indexedDB) return reject(new Error('No IndexedDB'));
+        const req = indexedDB.open(DB_NAME, 1);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(DB_STORE)) {
+            db.createObjectStore(DB_STORE);
+          }
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function idbGet(key) {
+      try {
+        const db = await openIDB();
+        return await new Promise((resolve, reject) => {
+          const tx = db.transaction(DB_STORE, 'readonly');
+          const req = tx.objectStore(DB_STORE).get(key);
+          req.onsuccess = () => resolve(req.result || null);
+          req.onerror = () => reject(req.error);
+        });
+      } catch {
+        return null;
+      }
+    }
+
+    async function idbSet(key, value) {
+      try {
+        const db = await openIDB();
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(DB_STORE, 'readwrite');
+          tx.objectStore(DB_STORE).put(value, key);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      } catch (e) {
+        console.warn('IndexedDB save fallback:', e);
+      }
+    }
+
+    function updateStorageBadge() {
+      const txt = document.getElementById('storageStatusText');
+      if (!txt) return;
+      txt.textContent = serverAvailable
+        ? 'Localhost Server-এ সংরক্ষিত (JSON + Files)'
+        : 'Localhost ব্রাউজার স্টোরেজে সংরক্ষিত (IndexedDB)';
+    }
+
+    async function initDataStore() {
+      // 1. Check if localhost Python persistence server is running
+      try {
+        const res = await fetch('/api/health', { cache: 'no-store' });
+        if (res.ok) {
+          serverAvailable = true;
+          const dataRes = await fetch('/api/data', { cache: 'no-store' });
+          if (dataRes.ok) {
+            const payload = await dataRes.json();
+            if (payload.hasData && payload.data) {
+              appData = normalizeAppData(payload.data);
+              await idbSet('appData', appData);
+              updateStorageBadge();
+              return;
+            }
+          }
+        }
+      } catch {
+        serverAvailable = false;
+      }
+
+      // 2. Load from IndexedDB (supports large uploaded images/videos)
+      const idbSaved = await idbGet('appData');
+      if (idbSaved) {
+        appData = normalizeAppData(idbSaved);
+        updateStorageBadge();
+        return;
+      }
+
+      // 3. Fallback to localStorage
+      try {
+        const ls = localStorage.getItem(LS_KEY);
+        if (ls) {
+          appData = normalizeAppData(JSON.parse(ls));
+        }
+      } catch {}
+
+      updateStorageBadge();
+    }
+
+    function normalizeAppData(raw) {
+      const base = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      const resources = Array.isArray(raw.resources) ? raw.resources.map(r => {
+        if (r && r.id === 'r9' && (r.youtubeId === 'M7lc1UVf-VE' || (r.videoUrl || '').includes('M7lc1UVf-VE'))) {
+          return base.resources.find(x => x.id === 'r9') || r;
+        }
+        return r;
+      }) : base.resources;
+      return {
+        members: Array.isArray(raw.members) ? raw.members : base.members,
+        history: Array.isArray(raw.history) ? raw.history : base.history,
+        messages: Array.isArray(raw.messages) ? raw.messages : base.messages,
+        resources
+      };
+    }
+
+    async function persistData() {
+      await idbSet('appData', appData);
+      try {
+        localStorage.setItem(LS_KEY, JSON.stringify(appData));
+      } catch {
+        // Large base64 payloads exceed 5MB localStorage quota; IndexedDB & server handle them cleanly.
+      }
+      if (serverAvailable) {
+        try {
+          await fetch('/api/data', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ data: appData })
+          });
+        } catch (err) {
+          console.warn('Server sync warning:', err);
+        }
+      }
+    }
+
+    async function maybeUploadFileToServer(fileDataUrl, filename) {
+      if (!serverAvailable || !fileDataUrl || !fileDataUrl.startsWith('data:')) {
+        return fileDataUrl;
+      }
+      try {
+        const res = await fetch('/api/upload', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ dataUrl: fileDataUrl, filename })
+        });
+        if (res.ok) {
+          const json = await res.json();
+          if (json.ok && json.url) return json.url;
+        }
+      } catch {}
+      return fileDataUrl;
+    }
+
+    /* ==========================================================================
+       4. RENDERING FUNCTIONS
+       ========================================================================== */
+    function renderStats() {
+      const resCount = document.getElementById('statResourceCount');
+      if (resCount) {
+        resCount.textContent = (appData.resources.length + appData.messages.length).toLocaleString('bn-BD');
+      }
+    }
+
+    function setResourceFilter(filterVal, btn) {
+      activeResourceFilter = filterVal;
+      document.querySelectorAll('.pill-tab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      renderResources();
+    }
+
+    function renderResources() {
+      const grid = document.getElementById('resourceBentoGrid');
+      if (!grid) return;
+
+      // Combine resources + text articles into unified view
+      const textItems = appData.messages.map(msg => ({
+        id: msg.id,
+        kind: 'লেখা',
+        category: msg.category || 'বাণী ও সম্পাদকীয়',
+        title: msg.title,
+        author: msg.author,
+        role: msg.role,
+        description: msg.body,
+        src: msg.portrait || msg.scanSrc || '',
+        createdAt: msg.createdAt || 'সম্পাদকীয়'
+      }));
+
+      const combined = [...appData.resources, ...textItems];
+      const filtered = activeResourceFilter === 'all'
+        ? combined
+        : combined.filter(item => item.kind === activeResourceFilter);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div style="grid-column:1/-1;background:var(--paper-card);border:1.5px solid var(--paper-border);padding:30px;border-radius:12px;text-align:center;">এই ক্যাটাগরিতে কোনো রিসোর্স পাওয়া যায়নি। উপরে "+ নতুন রিসোর্স যোগ করুন" বাটনে ক্লিক করে আপলোড করুন।</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(item => {
+        if (item.kind === 'ভিডিও') {
+          const ytId = item.youtubeId || extractYouTubeId(item.videoUrl);
+          let mediaHtml = '';
+          if (ytId) {
+            mediaHtml = `
+              <div class="yt-poster" id="yt-slot-${escapeHtml(item.id)}" onclick="activateVideoEmbed('${escapeHtml(item.id)}', '${escapeHtml(ytId)}')">
+                <img src="${getVideoThumbUrl(ytId)}" alt="${escapeHtml(item.title)}" onerror="this.src='./CU 18 Batch/Train_Image_1.jpeg'" />
+                <div class="yt-play-circle">▶</div>
+              </div>
+            `;
+          } else if (item.videoUrl) {
+            mediaHtml = `<video controls preload="metadata" src="${escapeHtml(item.videoUrl)}"></video>`;
+          } else {
+            mediaHtml = `<div style="height:100%;display:flex;align-items:center;justify-content:center;color:#FBF2DC;padding:16px;text-align:center;">ভিডিও লিংক পাওয়া যায়নি</div>`;
+          }
+          return `
+            <article class="resource-card">
+              <div class="mosaic-corner"></div>
+              <div class="resource-media-box">
+                <span class="resource-type-badge badge-video">▶ ভিডিও</span>
+                ${mediaHtml}
+              </div>
+              <div class="resource-body">
+                <div>
+                  <h4>${escapeHtml(item.title)}</h4>
+                  <p>${escapeHtml(item.description || 'ব্যাচ-১৮ ভিডিও আর্কাইভ')}</p>
+                </div>
+                <div class="resource-footer">
+                  <span>${escapeHtml(item.author || 'ব্যাচ-১৮')} • ${escapeHtml(item.createdAt === 'YouTube এমবেড' ? 'ভিডিও আর্কাইভ' : (item.createdAt || ''))}</span>
+                  <div style="display:flex;gap:6px;">
+                    ${ytId ? `<button class="resource-link-btn" onclick="activateVideoEmbed('${escapeHtml(item.id)}', '${escapeHtml(ytId)}')">এখানেই চালান</button>` : ''}
+                    ${ytId ? `<button class="resource-link-btn" onclick="openVideoLightbox('${escapeHtml(ytId)}', '${escapeHtml(item.title)}')">বড় পর্দা</button>` : ''}
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        }
+
+        if (item.kind === 'লেখা') {
+          return `
+            <article class="resource-card">
+              <div class="mosaic-corner"></div>
+              <div class="resource-text-banner">
+                <span class="resource-type-badge badge-text" style="position:static;display:inline-block;margin-bottom:8px;">📝 লেখা / বাণী</span>
+                <h4 style="font-family:'Tiro Bangla',serif;font-size:1.22rem;color:var(--crimson-800);">${escapeHtml(item.title)}</h4>
+                <div style="font-size:0.82rem;color:var(--emerald-900);font-weight:600;">${escapeHtml(item.author)}${item.role ? ' — ' + escapeHtml(item.role) : ''}</div>
+              </div>
+              <div class="resource-body">
+                <p style="-webkit-line-clamp:4;">${escapeHtml(item.description)}</p>
+                <div class="resource-footer">
+                  <span>${escapeHtml(item.category || 'প্রবন্ধ')}</span>
+                  <button class="resource-link-btn" onclick="openArticleReader('${escapeHtml(item.id)}')">সম্পূর্ণ পড়ুন</button>
+                </div>
+              </div>
+            </article>
+          `;
+        }
+
+        const badgeClass = item.kind === 'ম্যাগাজিন স্ক্যান' ? 'badge-scan' : 'badge-image';
+        return `
+          <article class="resource-card">
+            <div class="mosaic-corner"></div>
+            <div class="resource-media-box">
+              <span class="resource-type-badge ${badgeClass}">${escapeHtml(item.kind)}</span>
+              <img src="${escapeHtml(item.src)}" alt="${escapeHtml(item.title)}" onclick="openLightbox('${escapeHtml(item.src)}', '${escapeHtml(item.title)}')" onerror="this.src='./CU 18 Batch/5.jpeg'" />
+            </div>
+            <div class="resource-body">
+              <div>
+                <h4>${escapeHtml(item.title)}</h4>
+                <p>${escapeHtml(item.description || '')}</p>
+              </div>
+              <div class="resource-footer">
+                <span>${escapeHtml(item.author || 'আর্কাইভ')} • ${escapeHtml(item.createdAt || '')}</span>
+                <button class="resource-link-btn" onclick="openLightbox('${escapeHtml(item.src)}', '${escapeHtml(item.title)}')">বড় করে দেখুন</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function activateVideoEmbed(slotId, videoId) {
+      const el = document.getElementById('yt-slot-' + slotId);
+      if (!el) return;
+      el.outerHTML = `<iframe src="${getEmbedVideoUrl(videoId)}&autoplay=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+    }
+
+    function openVideoLightbox(videoId, title) {
+      document.getElementById('lightboxTitle').textContent = title || 'ভিডিও প্লেয়ার';
+      document.getElementById('lightboxBody').innerHTML = `
+        <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;background:#000;">
+          <iframe src="${getEmbedVideoUrl(videoId)}&autoplay=1" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div style="margin-top:10px;text-align:center;font-size:0.86rem;color:var(--ink-500);">
+          ভিডিওটি সরাসরি এই ওয়েবসাইটের ভেতর থেকেই প্লে হচ্ছে।
+        </div>
+      `;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    function openLightbox(src, title) {
+      document.getElementById('lightboxTitle').textContent = title || 'ছবি প্রিভিউ';
+      document.getElementById('lightboxBody').innerHTML = `
+        <div style="text-align:center;background:#111;border-radius:10px;padding:10px;">
+          <img src="${escapeHtml(src)}" alt="${escapeHtml(title)}" style="max-width:100%;max-height:74vh;border-radius:6px;object-fit:contain;" />
+        </div>
+      `;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    function openArticleReader(id) {
+      const msg = appData.messages.find(m => m.id === id);
+      if (!msg) return;
+      const portrait = msg.portrait || createMemberAvatarSVG(msg.author, 'লেখক', '#A83228');
+      const paras = msg.body.split('\n').filter(Boolean).map(p => `<p style="margin-bottom:12px;line-height:1.8;">${escapeHtml(p.trim())}</p>`).join('');
+      document.getElementById('lightboxTitle').textContent = msg.title;
+      document.getElementById('lightboxBody').innerHTML = `
+        <div style="display:flex;align-items:center;gap:14px;padding-bottom:14px;border-bottom:1.5px solid var(--paper-border);margin-bottom:16px;">
+          <div class="member-avatar" style="width:68px;height:68px;"><img src="${escapeHtml(portrait)}" alt="${escapeHtml(msg.author)}" /></div>
+          <div>
+            <h3 style="font-family:'Tiro Bangla',serif;color:var(--crimson-800);font-size:1.4rem;">${escapeHtml(msg.title)}</h3>
+            <p style="font-weight:600;color:var(--emerald-900);">${escapeHtml(msg.author)} ${msg.role ? '— ' + escapeHtml(msg.role) : ''}</p>
+          </div>
+        </div>
+        <div style="font-size:1rem;text-align:justify;">${paras}</div>
+        <div style="margin-top:16px;padding-top:12px;border-top:1px dashed var(--paper-border);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <strong style="color:var(--emerald-800);">${escapeHtml(msg.signature || msg.author)}</strong>
+          ${msg.scanSrc ? `<button class="btn btn-paper" onclick="openLightbox('${escapeHtml(msg.scanSrc)}', '${escapeHtml(msg.title)} — মূল স্ক্যান')">মূল ম্যাগাজিন পাতা দেখুন</button>` : ''}
+        </div>
+      `;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightboxModal').classList.remove('open');
+      document.getElementById('lightboxBody').innerHTML = '';
+    }
+
+    /* ==========================================================================
+       5. DIRECTORY RENDERING (CARD + TABLE VIEWS)
+       ========================================================================== */
+    function setMemberView(mode) {
+      memberViewMode = mode;
+      document.getElementById('btnCardView').classList.toggle('active', mode === 'card');
+      document.getElementById('btnTableView').classList.toggle('active', mode === 'table');
+      renderMembers();
+    }
+
+    function renderMembers() {
+      const query = (document.getElementById('searchInput')?.value || '').toLowerCase().trim();
+      const deptFilter = document.getElementById('deptFilter')?.value || '';
+      const bloodFilter = document.getElementById('bloodFilter')?.value || '';
+      const container = document.getElementById('memberGrid');
+      if (!container) return;
+
+      const filtered = appData.members.filter(m => {
+        const matchQuery = !query ||
+          (m.name && m.name.toLowerCase().includes(query)) ||
+          (m.profession && m.profession.toLowerCase().includes(query)) ||
+          (m.address && m.address.toLowerCase().includes(query)) ||
+          (m.mobile && m.mobile.toLowerCase().includes(query)) ||
+          (m.dept && m.dept.toLowerCase().includes(query));
+        const matchDept = !deptFilter || m.dept === deptFilter;
+        const matchBlood = !bloodFilter || m.blood === bloodFilter;
+        return matchQuery && matchDept && matchBlood;
+      });
+
+      if (filtered.length === 0) {
+        container.className = '';
+        container.innerHTML = `<div style="background:var(--paper-card);border:1.5px solid var(--paper-border);padding:26px;border-radius:12px;text-align:center;">কোনো সদস্য খুঁজে পাওয়া যায়নি।</div>`;
+        return;
+      }
+
+      if (memberViewMode === 'table') {
+        container.className = 'member-table-wrap';
+        container.innerHTML = `
+          <table class="member-table">
+            <thead>
+              <tr>
+                <th>নাম</th>
+                <th>বিভাগ / পদবি</th>
+                <th>পেশা</th>
+                <th>রক্ত</th>
+                <th>মোবাইল</th>
+                <th>বিস্তারিত</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${filtered.map(m => `
+                <tr>
+                  <td><strong>${escapeHtml(m.name)}</strong></td>
+                  <td>${escapeHtml(m.dept)}<br><small style="color:var(--crimson-700);">${escapeHtml(m.role || '')}</small></td>
+                  <td>${escapeHtml(m.profession || '—')}</td>
+                  <td>${m.blood ? `<span class="blood-pill">${escapeHtml(m.blood)}</span>` : '—'}</td>
+                  <td>${escapeHtml(m.mobile || '—')}</td>
+                  <td><button class="resource-link-btn" onclick="openMemberDetails('${escapeHtml(m.id)}')">দেখুন</button></td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        `;
+        return;
+      }
+
+      container.className = 'member-grid';
+      container.innerHTML = filtered.map((m, idx) => {
+        const avatarSrc = m.photo || createMemberAvatarSVG(m.name, m.dept, idx % 2 === 0 ? '#165B40' : '#A83228');
+        return `
+          <article class="member-card">
+            <div class="mosaic-corner"></div>
+            <div>
+              <div class="member-top" style="margin-top:8px;">
+                <div class="member-avatar">
+                  <img src="${escapeHtml(avatarSrc)}" alt="${escapeHtml(m.name)}" />
+                </div>
+                <div class="member-head">
+                  <h3>${escapeHtml(m.name)}</h3>
+                  <div>
+                    ${m.dept ? `<span class="member-dept-badge">${escapeHtml(m.dept)}</span>` : ''}
+                    ${m.role ? `<span class="member-role-badge">${escapeHtml(m.role)}</span>` : ''}
+                  </div>
+                </div>
+              </div>
+              <ul class="member-meta-list">
+                ${m.profession ? `<li><strong>পেশা:</strong> ${escapeHtml(m.profession)}</li>` : ''}
+                ${m.address ? `<li><strong>ঠিকানা:</strong> ${escapeHtml(m.address)}</li>` : ''}
+                ${m.blood ? `<li><strong>রক্তের গ্রুপ:</strong> <span class="blood-pill">${escapeHtml(m.blood)}</span></li>` : ''}
+                ${m.mobile ? `<li><strong>মোবাইল:</strong> ${escapeHtml(m.mobile)}</li>` : ''}
+              </ul>
+            </div>
+            <div class="member-card-footer">
+              <span style="font-size:0.8rem;color:var(--ink-500);">${m.dob ? 'জন্ম: ' + escapeHtml(m.dob) : 'ব্যাচ-১৮'}</span>
+              <button class="resource-link-btn" onclick="openMemberDetails('${escapeHtml(m.id)}')">বিস্তারিত দেখুন</button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openMemberDetails(id) {
+      const m = appData.members.find(x => x.id === id);
+      if (!m) return;
+      document.getElementById('modalMemberName').textContent = m.name;
+      const avatarSrc = m.photo || createMemberAvatarSVG(m.name, m.dept, '#165B40');
+      document.getElementById('modalMemberBody').innerHTML = `
+        <div style="display:flex;gap:18px;align-items:center;margin-bottom:18px;flex-wrap:wrap;">
+          <div class="member-avatar" style="width:92px;height:92px;">
+            <img src="${escapeHtml(avatarSrc)}" alt="${escapeHtml(m.name)}" />
+          </div>
+          <div>
+            <h4 style="font-size:1.35rem;color:var(--emerald-900);">${escapeHtml(m.name)}</h4>
+            <p style="color:var(--crimson-700);font-weight:700;">${escapeHtml(m.role || 'সদস্য')} • ${escapeHtml(m.dept || 'ব্যাচ-১৮')}</p>
+          </div>
+        </div>
+        <div style="display:grid;gap:10px;font-size:0.95rem;background:var(--paper-base);padding:16px;border-radius:10px;border:1px solid var(--paper-border);">
+          <div><strong>জন্মতারিখ:</strong> ${escapeHtml(m.dob || 'উল্লেখ নেই')}</div>
+          <div><strong>পেশা:</strong> ${escapeHtml(m.profession || 'উল্লেখ নেই')}</div>
+          <div><strong>ঠিকানা:</strong> ${escapeHtml(m.address || 'উল্লেখ নেই')}</div>
+          <div><strong>রক্তের গ্রুপ:</strong> <span class="blood-pill">${escapeHtml(m.blood || 'N/A')}</span></div>
+          <div><strong>মোবাইল:</strong> ${escapeHtml(m.mobile || 'উল্লেখ নেই')}</div>
+          <div><strong>ইমেইল:</strong> ${escapeHtml(m.email || 'উল্লেখ নেই')}</div>
+          <div><strong>স্বামী/স্ত্রী:</strong> ${escapeHtml(m.spouse || 'উল্লেখ নেই')}</div>
+          <div><strong>সন্তান:</strong> ${escapeHtml(m.children || 'উল্লেখ নেই')}</div>
+        </div>
+      `;
+      document.getElementById('memberModal').classList.add('open');
+    }
+
+    /* ==========================================================================
+       6. COMMITTEE, HISTORY, MESSAGES & MEMORIAM RENDERING
+       ========================================================================== */
+    function renderCommitteeAndHistory() {
+      const committeeGrid = document.getElementById('committeeGrid');
+      const historyGrid = document.getElementById('historyGrid');
+      if (!committeeGrid || !historyGrid) return;
+
+      const execMembers = appData.members.filter(m => m.dept === 'কার্যনির্বাহী পরিষদ');
+      const topOfficers = execMembers.filter(m => m.tier === 'top' || /সভাপতি|অর্থ সম্পাদক|সাধারণ সম্পাদক/.test(m.role));
+      const others = execMembers.filter(m => !topOfficers.includes(m));
+
+      const renderCards = (list, highlight) => `
+        <div class="committee-grid">
+          ${list.map((m, i) => {
+            const avatar = m.photo || createMemberAvatarSVG(m.name, 'কমিটি', highlight ? '#A83228' : '#165B40');
+            return `
+              <div class="committee-card ${highlight ? 'executive-top' : ''}">
+                <div class="member-avatar" style="margin:0 auto;width:78px;height:78px;">
+                  <img src="${escapeHtml(avatar)}" alt="${escapeHtml(m.name)}" />
+                </div>
+                <h4>${escapeHtml(m.name)}</h4>
+                <span class="role">${escapeHtml(m.role)}</span>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      `;
+
+      committeeGrid.innerHTML = `
+        <div class="committee-tier-title">শীর্ষ কার্যনির্বাহী কর্মকর্তাবৃন্দ (২০২৩–২৪)</div>
+        ${renderCards(topOfficers, true)}
+        <div class="committee-tier-title">সম্পাদকমণ্ডলী ও নির্বাহী সদস্যবৃন্দ</div>
+        ${renderCards(others, false)}
+      `;
+
+      historyGrid.innerHTML = appData.history.map(h => `
+        <div class="history-card">
+          <div class="history-card-header">${escapeHtml(h.year)}</div>
+          <div class="history-card-body">
+            <div class="history-role-row"><span>সভাপতি</span><span>${escapeHtml(h.president)}</span></div>
+            <div class="history-role-row"><span>অর্থ-সম্পাদক</span><span>${escapeHtml(h.treasurer)}</span></div>
+            <div class="history-role-row"><span>সাধারণ সম্পাদক</span><span>${escapeHtml(h.secretary)}</span></div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderMessages() {
+      const grid = document.getElementById('messagesGrid');
+      if (!grid) return;
+      grid.innerHTML = appData.messages.map(msg => {
+        const portrait = msg.portrait || createMemberAvatarSVG(msg.author, 'বার্তা', msg.id === 'msg2' ? '#A83228' : '#165B40');
+        const paragraphs = msg.body.split('\n').filter(Boolean).slice(0, 3).map(p => `<p>${escapeHtml(p.trim())}</p>`).join('');
+        return `
+          <article class="message-card">
+            <div>
+              <div class="message-author-bar">
+                <div class="member-avatar" style="width:64px;height:64px;">
+                  <img src="${escapeHtml(portrait)}" alt="${escapeHtml(msg.author)}" />
+                </div>
+                <div>
+                  <h3>${escapeHtml(msg.title)}</h3>
+                  <p>${escapeHtml(msg.author)} ${msg.role ? '— ' + escapeHtml(msg.role) : ''}</p>
+                </div>
+              </div>
+              <div class="message-body">${paragraphs}</div>
+            </div>
+            <div class="message-footer-bar">
+              <span class="message-signature">${escapeHtml(msg.signature || msg.author)}</span>
+              <div style="display:flex;gap:6px;">
+                ${msg.scanSrc ? `<button class="resource-link-btn" onclick="openLightbox('${escapeHtml(msg.scanSrc)}', '${escapeHtml(msg.title)}')">মূল পাতা</button>` : ''}
+                <button class="resource-link-btn" onclick="openArticleReader('${escapeHtml(msg.id)}')">সম্পূর্ণ পড়ুন</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderMemoriam() {
+      const container = document.getElementById('memoriamRoster');
+      if (!container) return;
+      const q = (document.getElementById('memoriamSearch')?.value || '').toLowerCase().trim();
+      const filtered = DEPARTED_FRIENDS.filter(line => !q || line.toLowerCase().includes(q));
+      container.innerHTML = filtered.map(line => `<div class="memoriam-item">${escapeHtml(line)}</div>`).join('');
+    }
+
+    /* ==========================================================================
+       7. CENTRALIZED UPLOAD STUDIO (IMAGE, TEXT, VIDEO, MEMBER, MANAGE)
+       ========================================================================== */
+    function openUploadStudio(e, initialTab) {
+      if (e) e.preventDefault();
+      activeUploadTab = initialTab || 'media';
+      document.getElementById('uploadModal').classList.add('open');
+      renderUploadStudioShell();
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
+
+    function renderUploadStudioShell() {
+      const container = document.getElementById('uploadModalContent');
+      container.innerHTML = `
+        <div style="display:flex;justify-content:space-between;align-items:center;background:var(--emerald-100);padding:10px 14px;border-radius:8px;margin-bottom:16px;flex-wrap:wrap;gap:8px;">
+          <div style="font-size:0.88rem;color:var(--emerald-900);">
+            <strong>সংরক্ষণ মোড:</strong> ${serverAvailable ? 'Localhost Server (Disk JSON + Uploads)' : 'Localhost Browser Storage (IndexedDB)'}
+          </div>
+          <span style="font-size:0.8rem;font-weight:700;color:var(--crimson-700);">আপলোড করার সাথে সাথেই লোকালহোস্টে সেভ হবে</span>
+        </div>
+
+        <div class="upload-tabs">
+          <button class="upload-tab-btn ${activeUploadTab === 'media' ? 'active' : ''}" onclick="switchUploadTab('media')">📷 ছবি আপলোড</button>
+          <button class="upload-tab-btn ${activeUploadTab === 'video' ? 'active' : ''}" onclick="switchUploadTab('video')">▶ ভিডিও আপলোড</button>
+          <button class="upload-tab-btn ${activeUploadTab === 'post' ? 'active' : ''}" onclick="switchUploadTab('post')">📝 লেখা / বাণী</button>
+          <button class="upload-tab-btn ${activeUploadTab === 'member' ? 'active' : ''}" onclick="switchUploadTab('member')">👤 সদস্য যোগ</button>
+          <button class="upload-tab-btn ${activeUploadTab === 'manage' ? 'active' : ''}" onclick="switchUploadTab('manage')">⚙ ম্যানেজ ও ব্যাকআপ</button>
+        </div>
+
+        <div id="uploadTabBody"></div>
+      `;
+      switchUploadTab(activeUploadTab);
+    }
+
+    function switchUploadTab(tab) {
+      activeUploadTab = tab;
+      document.querySelectorAll('.upload-tab-btn').forEach(btn => {
+        const match =
+          (tab === 'media' && btn.textContent.includes('ছবি')) ||
+          (tab === 'video' && btn.textContent.includes('ভিডিও')) ||
+          (tab === 'post' && btn.textContent.includes('লেখা')) ||
+          (tab === 'member' && btn.textContent.includes('সদস্য')) ||
+          (tab === 'manage' && btn.textContent.includes('ম্যানেজ'));
+        btn.classList.toggle('active', match);
+      });
+
+      const body = document.getElementById('uploadTabBody');
+      if (!body) return;
+
+      if (tab === 'media') {
+        body.innerHTML = `
+          <form onsubmit="handleAddImage(event)">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>ছবির শিরোনাম *</label>
+                <input type="text" id="upImgTitle" required placeholder="যেমন: ৮ম পুনর্মিলনীর গ্রুপ ছবি" />
+              </div>
+              <div class="form-group">
+                <label>রিসোর্সের ধরন</label>
+                <select id="upImgKind">
+                  <option value="ছবি">ছবি (পুনর্মিলনী / ক্যাম্পাস)</option>
+                  <option value="ম্যাগাজিন স্ক্যান">ম্যাগাজিন স্ক্যান পাতা</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>ছবি ফাইল আপলোড (JPG/PNG/WEBP)</label>
+                <input type="file" id="upImgFile" accept="image/*" onchange="previewSelectedImage(this)" />
+              </div>
+              <div class="form-group">
+                <label>অথবা ছবির URL</label>
+                <input type="text" id="upImgUrl" placeholder="https://..." />
+              </div>
+            </div>
+            <div id="upImgPreviewWrap" style="display:none;margin-bottom:12px;">
+              <img id="upImgPreview" style="max-height:150px;border-radius:8px;border:1.5px solid var(--paper-border);" />
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>প্রকাশক / উৎস</label>
+                <input type="text" id="upImgAuthor" placeholder="যেমন: ব্যাচ-১৮ আর্কাইভ" />
+              </div>
+              <div class="form-group">
+                <label>সংক্ষিপ্ত বিবরণ</label>
+                <input type="text" id="upImgDesc" placeholder="ছবি সম্পর্কে সংক্ষিপ্ত তথ্য" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-emerald">ছবি সংরক্ষণ ও প্রকাশ করুন</button>
+          </form>
+        `;
+      } else if (tab === 'video') {
+        body.innerHTML = `
+          <form onsubmit="handleAddVideo(event)">
+            <div class="form-group">
+              <label>ভিডিও লিংক (URL) — ওয়েবসাইটের ভেতরেই প্লে হবে</label>
+              <input type="text" id="upVidUrl" placeholder="https://... (ভিডিও লিংক পেস্ট করুন)" oninput="updateVideoLivePreview()" />
+            </div>
+            <div id="vidLivePreview" class="yt-preview-box" style="display:none;"></div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>ভিডিওর শিরোনাম *</label>
+                <input type="text" id="upVidTitle" required placeholder="যেমন: ব্যাচ-১৮ পুনর্মিলনী ভিডিও" />
+              </div>
+              <div class="form-group">
+                <label>অথবা লোকাল ভিডিও ফাইল (MP4/WebM)</label>
+                <input type="file" id="upVidFile" accept="video/*" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>প্রকাশক</label>
+                <input type="text" id="upVidAuthor" placeholder="যেমন: সাংস্কৃতিক সম্পাদক" />
+              </div>
+              <div class="form-group">
+                <label>বিবরণ</label>
+                <input type="text" id="upVidDesc" placeholder="ভিডিও সম্পর্কে সংক্ষিপ্ত বর্ণনা" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-crimson">ভিডিও সংরক্ষণ ও প্রকাশ করুন</button>
+          </form>
+        `;
+      } else if (tab === 'post') {
+        body.innerHTML = `
+          <form onsubmit="handleAddMessage(event)">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>লেখা / বাণীর শিরোনাম *</label>
+                <input type="text" id="newMsgTitle" required placeholder="যেমন: ক্যাম্পাসের শাটল ট্রেন স্মৃতি" />
+              </div>
+              <div class="form-group">
+                <label>লেখকের নাম *</label>
+                <input type="text" id="newMsgAuthor" required placeholder="লেখকের নাম" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>পদবি / বিভাগ</label>
+                <input type="text" id="newMsgRole" placeholder="যেমন: সদস্য, অ্যাকাউন্টিং (ব্যাচ-১৮)" />
+              </div>
+              <div class="form-group">
+                <label>লেখকের ছবি (ঐচ্ছিক)</label>
+                <input type="file" id="newMsgPhoto" accept="image/*" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label>মূল লেখা / প্রবন্ধ / বাণী *</label>
+              <textarea id="newMsgBody" rows="5" required placeholder="এখানে সম্পূর্ণ লেখা লিখুন বা পেস্ট করুন..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-emerald">লেখা প্রকাশ ও সংরক্ষণ করুন</button>
+          </form>
+        `;
+      } else if (tab === 'member') {
+        body.innerHTML = `
+          <form onsubmit="handleAddMember(event)">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>সদস্যের নাম *</label>
+                <input type="text" id="newMemName" required placeholder="যেমন: মোঃ রফিকুল ইসলাম" />
+              </div>
+              <div class="form-group">
+                <label>বিভাগ / গ্রুপ</label>
+                <select id="newMemDept">
+                  <option value="অ্যাকাউন্টিং">অ্যাকাউন্টিং</option>
+                  <option value="কার্যনির্বাহী পরিষদ">কার্যনির্বাহী পরিষদ</option>
+                  <option value="ব্যাচ-১৮ সাধারণ">ব্যাচ-১৮ সাধারণ</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>পদবি / ভূমিকা</label>
+                <input type="text" id="newMemRole" placeholder="যেমন: সদস্য / সভাপতি" />
+              </div>
+              <div class="form-group">
+                <label>রক্তের গ্রুপ</label>
+                <select id="newMemBlood">
+                  <option value="O+">O+</option>
+                  <option value="A+">A+</option>
+                  <option value="B+">B+</option>
+                  <option value="AB+">AB+</option>
+                  <option value="O-">O-</option>
+                  <option value="A-">A-</option>
+                  <option value="B-">B-</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>পেশা</label>
+                <input type="text" id="newMemProf" placeholder="পেশা ও প্রতিষ্ঠান" />
+              </div>
+              <div class="form-group">
+                <label>মোবাইল নম্বর</label>
+                <input type="text" id="newMemMobile" placeholder="০১৭XX-XXXXXX" />
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>ঠিকানা</label>
+                <input type="text" id="newMemAddr" placeholder="বর্তমান ঠিকানা" />
+              </div>
+              <div class="form-group">
+                <label>সদস্যের ছবি (ঐচ্ছিক)</label>
+                <input type="file" id="newMemPhoto" accept="image/*" />
+              </div>
+            </div>
+            <button type="submit" class="btn btn-emerald">সদস্য সংরক্ষণ করুন</button>
+          </form>
+        `;
+      } else if (tab === 'manage') {
+        body.innerHTML = `
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px;">
+            <button class="btn btn-emerald" onclick="exportBackupJSON()">JSON ব্যাকআপ ডাউনলোড</button>
+            <button class="btn btn-crimson" onclick="resetDemoData()">ডিফল্ট ম্যাগাজিন ডেটায় রিসেট</button>
+          </div>
+
+          <h4 style="color:var(--emerald-900);margin-bottom:8px;">রিসোর্স ও ভিডিও (${appData.resources.length} টি)</h4>
+          <div style="max-height:190px;overflow-y:auto;margin-bottom:16px;">
+            ${appData.resources.map(r => `
+              <div class="admin-list-item">
+                <span><strong>${escapeHtml(r.title)}</strong> <small>[${escapeHtml(r.kind)}]</small></span>
+                <button class="delete-btn" onclick="deleteResource('${escapeHtml(r.id)}')">মুছুন</button>
+              </div>
+            `).join('')}
+          </div>
+
+          <h4 style="color:var(--emerald-900);margin-bottom:8px;">লেখা ও বাণী (${appData.messages.length} টি)</h4>
+          <div style="max-height:150px;overflow-y:auto;margin-bottom:16px;">
+            ${appData.messages.map(msg => `
+              <div class="admin-list-item">
+                <span><strong>${escapeHtml(msg.title)}</strong> — ${escapeHtml(msg.author)}</span>
+                <button class="delete-btn" onclick="deleteMessage('${escapeHtml(msg.id)}')">মুছুন</button>
+              </div>
+            `).join('')}
+          </div>
+
+          <h4 style="color:var(--emerald-900);margin-bottom:8px;">সদস্য তালিকা (${appData.members.length} জন)</h4>
+          <div style="max-height:180px;overflow-y:auto;">
+            ${appData.members.map(m => `
+              <div class="admin-list-item">
+                <span><strong>${escapeHtml(m.name)}</strong> (${escapeHtml(m.dept)})</span>
+                <button class="delete-btn" onclick="deleteMember('${escapeHtml(m.id)}')">মুছুন</button>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+    }
+
+    function previewSelectedImage(input) {
+      const file = input.files && input.files[0];
+      const wrap = document.getElementById('upImgPreviewWrap');
+      const img = document.getElementById('upImgPreview');
+      if (!file || !wrap || !img) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        img.src = e.target.result;
+        wrap.style.display = 'block';
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function updateVideoLivePreview() {
+      const url = document.getElementById('upVidUrl')?.value || '';
+      const box = document.getElementById('vidLivePreview');
+      if (!box) return;
+      const vidId = extractYouTubeId(url);
+      if (!vidId) {
+        box.style.display = 'none';
+        box.innerHTML = '';
+        return;
+      }
+      box.style.display = 'block';
+      box.innerHTML = `
+        <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+          <img src="${getVideoThumbUrl(vidId)}" alt="ভিডিও থাম্বনেইল" style="width:140px;height:82px;object-fit:cover;border-radius:6px;border:1px solid var(--paper-border);" />
+          <div>
+            <div style="font-weight:700;color:var(--emerald-900);">✓ ভিডিও লিংক শনাক্ত হয়েছে (সাইটের ভেতরেই প্লে হবে)</div>
+            <div style="font-size:0.82rem;color:var(--ink-500);">আইডি: <code>${escapeHtml(vidId)}</code></div>
+          </div>
+        </div>
+      `;
+    }
+
+    function readFileAsDataURL(file) {
+      return new Promise((resolve) => {
+        if (!file) return resolve('');
+        const reader = new FileReader();
+        reader.onload = e => resolve(e.target.result);
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function handleAddImage(e) {
+      e.preventDefault();
+      const file = document.getElementById('upImgFile')?.files[0];
+      let src = document.getElementById('upImgUrl')?.value.trim() || '';
+      if (file) {
+        const dataUrl = await readFileAsDataURL(file);
+        src = await maybeUploadFileToServer(dataUrl, file.name);
+      }
+      if (!src) {
+        alert('দয়া করে একটি ছবি ফাইল আপলোড করুন অথবা ছবির URL দিন।');
+        return;
+      }
+      appData.resources.unshift({
+        id: 'r' + Date.now(),
+        kind: document.getElementById('upImgKind').value,
+        category: 'আপলোড',
+        title: document.getElementById('upImgTitle').value.trim(),
+        author: document.getElementById('upImgAuthor').value.trim() || 'ব্যাচ-১৮ সদস্য',
+        description: document.getElementById('upImgDesc').value.trim() || 'নতুন আপলোডকৃত ছবি',
+        src,
+        createdAt: new Date().toLocaleDateString('bn-BD')
+      });
+      await persistData();
+      renderAll();
+      closeModal('uploadModal');
+      showToast('ছবি সফলভাবে রিসোর্স হাব ও লোকালহোস্টে সংরক্ষিত হয়েছে!');
+    }
+
+    async function handleAddVideo(e) {
+      e.preventDefault();
+      const rawUrl = document.getElementById('upVidUrl')?.value.trim() || '';
+      const vidFile = document.getElementById('upVidFile')?.files[0];
+      const ytId = extractYouTubeId(rawUrl);
+
+      let videoUrl = rawUrl;
+      if (vidFile) {
+        const dataUrl = await readFileAsDataURL(vidFile);
+        videoUrl = await maybeUploadFileToServer(dataUrl, vidFile.name);
+      }
+
+      if (!ytId && !videoUrl) {
+        alert('দয়া করে একটি সঠিক ভিডিও লিংক দিন অথবা লোকাল ভিডিও ফাইল নির্বাচন করুন।');
+        return;
+      }
+
+      appData.resources.unshift({
+        id: 'v' + Date.now(),
+        kind: 'ভিডিও',
+        category: 'ভিডিও আর্কাইভ',
+        title: document.getElementById('upVidTitle').value.trim(),
+        author: document.getElementById('upVidAuthor').value.trim() || 'ব্যাচ-১৮',
+        description: document.getElementById('upVidDesc').value.trim() || 'আপলোডকৃত ভিডিও',
+        videoSourceType: ytId ? 'embed' : 'file',
+        youtubeId: ytId || '',
+        videoUrl,
+        createdAt: new Date().toLocaleDateString('bn-BD')
+      });
+      await persistData();
+      renderAll();
+      closeModal('uploadModal');
+      showToast('ভিডিও সফলভাবে যুক্ত ও লোকালহোস্টে সংরক্ষিত হয়েছে!');
+    }
+
+    async function handleAddMessage(e) {
+      e.preventDefault();
+      const photoFile = document.getElementById('newMsgPhoto')?.files[0];
+      let portrait = '';
+      if (photoFile) {
+        const dataUrl = await readFileAsDataURL(photoFile);
+        portrait = await maybeUploadFileToServer(dataUrl, photoFile.name);
+      }
+      const author = document.getElementById('newMsgAuthor').value.trim();
+      appData.messages.unshift({
+        id: 'msg' + Date.now(),
+        title: document.getElementById('newMsgTitle').value.trim(),
+        author,
+        role: document.getElementById('newMsgRole').value.trim() || 'ব্যাচ-১৮',
+        portrait,
+        body: document.getElementById('newMsgBody').value.trim(),
+        signature: author,
+        createdAt: new Date().toLocaleDateString('bn-BD')
+      });
+      await persistData();
+      renderAll();
+      closeModal('uploadModal');
+      showToast('নতুন লেখা সফলভাবে প্রকাশিত ও লোকালহোস্টে সংরক্ষিত হয়েছে!');
+    }
+
+    async function handleAddMember(e) {
+      e.preventDefault();
+      const photoFile = document.getElementById('newMemPhoto')?.files[0];
+      let photo = '';
+      if (photoFile) {
+        const dataUrl = await readFileAsDataURL(photoFile);
+        photo = await maybeUploadFileToServer(dataUrl, photoFile.name);
+      }
+      appData.members.unshift({
+        id: 'm' + Date.now(),
+        name: document.getElementById('newMemName').value.trim(),
+        dept: document.getElementById('newMemDept').value,
+        role: document.getElementById('newMemRole').value.trim() || 'সদস্য',
+        dob: '',
+        profession: document.getElementById('newMemProf').value.trim(),
+        address: document.getElementById('newMemAddr').value.trim(),
+        blood: document.getElementById('newMemBlood').value,
+        mobile: document.getElementById('newMemMobile').value.trim(),
+        email: '',
+        spouse: '',
+        children: '',
+        photo
+      });
+      await persistData();
+      renderAll();
+      closeModal('uploadModal');
+      showToast('নতুন সদস্য ডিরেক্টরি ও লোকালহোস্টে সংরক্ষিত হয়েছে!');
+    }
+
+    async function deleteResource(id) {
+      appData.resources = appData.resources.filter(r => r.id !== id);
+      await persistData();
+      renderAll();
+      switchUploadTab('manage');
+    }
+
+    async function deleteMessage(id) {
+      appData.messages = appData.messages.filter(m => m.id !== id);
+      await persistData();
+      renderAll();
+      switchUploadTab('manage');
+    }
+
+    async function deleteMember(id) {
+      appData.members = appData.members.filter(m => m.id !== id);
+      await persistData();
+      renderAll();
+      switchUploadTab('manage');
+    }
+
+    function exportBackupJSON() {
+      const blob = new Blob([JSON.stringify(appData, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'batch18-localhost-backup.json';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+    }
+
+    async function resetDemoData() {
+      if (!confirm('আপনি কি সকল পরিবর্তন মুছে ডিফল্ট ম্যাগাজিন ডেটায় ফিরে যেতে চান?')) return;
+      appData = JSON.parse(JSON.stringify(DEFAULT_DATA));
+      await persistData();
+      renderAll();
+      switchUploadTab('manage');
+      showToast('ডিফল্ট ম্যাগাজিন ডেটায় রিসেট করা হয়েছে।');
+    }
+
+    function renderAll() {
+      renderStats();
+      renderResources();
+      renderMembers();
+      renderCommitteeAndHistory();
+      renderMessages();
+      renderMemoriam();
+    }
+
+    /* ==========================================================================
+       8. INITIALIZATION
+       ========================================================================== */
+    document.addEventListener('DOMContentLoaded', async () => {
+      await initDataStore();
+      renderAll();
+
+      document.querySelectorAll('nav.main-nav a:not(.upload-cta-nav)').forEach(link => {
+        link.addEventListener('click', function () {
+          document.querySelectorAll('nav.main-nav a').forEach(a => a.classList.remove('active'));
+          this.classList.add('active');
+        });
+      });
+
+      // Close modals when clicking backdrop
+      document.querySelectorAll('.modal-backdrop').forEach(backdrop => {
+        backdrop.addEventListener('click', (ev) => {
+          if (ev.target === backdrop) {
+            if (backdrop.id === 'lightboxModal') closeLightbox();
+            else closeModal(backdrop.id);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
