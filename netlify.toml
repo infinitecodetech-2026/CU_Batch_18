@@ -1,0 +1,14 @@
+[build]
+  command = 'rm -rf dist && mkdir -p dist && cp cu_batch_18_prototype.html dist/index.html && cp -r "CU 18 Batch" "dist/CU 18 Batch"'
+  publish = "dist"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+
+[[redirects]]
+  from = "/cu_batch_18_prototype.html"
+  to = "/"
+  status = 301
